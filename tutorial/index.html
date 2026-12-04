@@ -199,7 +199,7 @@
 <header>
   <h1>Using BAI</h1>
   <!-- Change this date whenever the guide is edited. -->
-  <p class="updated">Last updated: 3 December 2026</p>
+  <p class="updated">Last updated: 4 December 2026</p>
   <p class="lede">
     BAI helps you understand your workload and become more aware of your work-life boundaries. 
     It can support you in communicating and negotiating these boundaries with others, 
@@ -611,6 +611,7 @@
     <li><a href="#schedule-check-a-date-before-you-say">check whether I am free on a date</a></li>
     <li><a href="#schedule-set-an-event-aside-dont-count">stop an event counting</a></li>
     <li><a href="#schedule-your-own-plans-on-a-day-off">mark a weekend event as my own plans</a></li>
+    <li><a href="#schedule-focus-time">mark time I blocked for focus work</a></li>
     <li><a href="#schedule-remind-me-to-prepare">get a reminder to prepare</a></li>
     <li><a href="#pillars-say-when-you-work-outside-your">say I am working outside my hours</a></li>
     <li><a href="#pillars-see-what-your-hours-are-made-of">see which events make up my hours</a></li>
@@ -1344,6 +1345,38 @@
     </figure>
   </div>
 
+  <div class="step" id="schedule-focus-time">
+    <div class="step-body">
+      <h3><span class="num">6b</span>Blocked time for focus work <span class="new">New</span></h3>
+      <p>
+        If you block time in your calendar to get your own work done, that block is
+        not a sign of an overloaded day – it is time you protected.
+        <strong>Tap the event</strong> and choose <strong>This is focus time</strong>.
+        For an event that repeats, such as a block every morning, choose
+        <strong>All in this series are focus time</strong> to mark them all at once.
+      </p>
+      <ul>
+        <li>The event stays on your schedule, marked <em>Focus time · not
+            counted</em>.</li>
+        <li>It is <strong>not counted</strong> in your hours, the ring or overload, so a
+            day full of focus blocks does not make you Stretched.</li>
+        <li>While it runs, BAI sets your status to <strong>Heads-down</strong>, in Work
+            and in Life mode, so people can see you are not to be interrupted. If a
+            meeting is booked on top of it, the meeting is what Now and next shows.</li>
+        <li>It is counted on its own, under <a href="#insights-focus-time">Focus
+            time</a> in Insights.</li>
+        <li>You decide which events are focus time – BAI never guesses it from the
+            title.</li>
+        <li>To undo it, tap the event and choose <strong>Not focus time</strong>. You
+            can still do that after it has ended.</li>
+      </ul>
+    </div>
+    <figure>
+      <img src="img/schedule-focus-time.png" alt="The sheet that opens when you tap a repeating Focus block, offering This one is focus time and All in this series are focus time under the Don't count choices" onerror="shotMissing(this)">
+      <figcaption>Schedule · this is focus time</figcaption>
+    </figure>
+  </div>
+
   <div class="step" id="schedule-new-in-your-calendar">
     <div class="step-body">
       <h3><span class="num">7</span>New in your calendar</h3>
@@ -1426,10 +1459,12 @@
         <em>entries with no hours</em> rather than time booked.
       </li>
       <li>
-        <strong>Three things take an event out of the figures:</strong> declining it
+        <strong>Four things take an event out of the figures:</strong> declining it
         outright, setting it to <em>Show as: Free</em> in your calendar app, and your own
-        choice to <em>Don't count</em> it (above). Cancelled events are ignored
-        entirely.
+        choice to <em>Don't count</em> it or to mark it as
+        <a href="#schedule-focus-time">focus time</a> (above). Cancelled events are
+        ignored entirely. Focus time is the one of the four that still sets your
+        status while it runs.
       </li>
     </ul>
     <p class="why">
@@ -1553,7 +1588,8 @@
         <li>Move off Stretched yourself on a Work day and BAI stops raising it that day:
             meetings take you to Heads-down and then back to the status you set.</li>
         <li>Change your mind about the load — <strong>set events aside</strong> with
-            <em>Don't count</em>, or delete or shorten them — and if the day is no longer
+            <em>Don't count</em>, mark them as <a href="#schedule-focus-time">focus
+            time</a>, or delete or shorten them — and if the day is no longer
             overloaded, the Stretched BAI raised <strong>comes down by itself</strong>
             to what fits.</li>
         <li>A Stretched <strong>you chose</strong> — on the Status page or through your
@@ -1967,6 +2003,27 @@
     <figure>
       <img src="img/insights-personal-time.png" alt="The Your personal time panel in Insights, with three parts: Events in your Life mode, Work outside hours, and Your own plans, each with its hours and days" onerror="shotMissing(this)">
       <figcaption>Insights · your personal time</figcaption>
+    </figure>
+  </div>
+
+  <div class="step" id="insights-focus-time">
+    <div class="step-body">
+      <h3><span class="num">5b</span>Focus time <span class="new">New</span></h3>
+      <p>
+        How much time you blocked for focus work over the last 7 days, and on how
+        many days – the events you marked as
+        <a href="#schedule-focus-time">focus time</a> on Schedule. Only time that has
+        already happened is counted. <strong>Tap it</strong> to see the events, day by
+        day.
+      </p>
+      <p>
+        The panel appears only once you have marked some focus time. Because focus time
+        is not counted in your booked hours, this is where you see it.
+      </p>
+    </div>
+    <figure>
+      <img src="img/insights-focus-time.png" alt="The Focus time panel in Insights, showing hours of focus time and the number of days with focus time" onerror="shotMissing(this)">
+      <figcaption>Insights · focus time</figcaption>
     </figure>
   </div>
 
