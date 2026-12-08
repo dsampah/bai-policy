@@ -199,7 +199,7 @@
 <header>
   <h1>Using BAI</h1>
   <!-- Change this date whenever the guide is edited. -->
-  <p class="updated">Last updated: 7 December 2026</p>
+  <p class="updated">Last updated: 8 December 2026</p>
   <p class="lede">
     BAI helps you understand your workload and become more aware of your work-life boundaries. 
     It can support you in communicating and negotiating these boundaries with others, 
@@ -389,6 +389,9 @@
       <p>
         Forgot to say? When something suggests you worked, BAI asks the next day:
         <em>Did you work outside your hours yesterday?</em> Your answer only saves the hours.
+        <span class="new">New</span> On a Monday it asks about the weekend, and your answer
+        is what tells Insights whether a busy weekend was work: hours count it as worked,
+        <strong>None</strong> as not work.
         If you already set the time with the yellow line, it does not ask again.
       </p>
       <p>
@@ -399,8 +402,10 @@
       <p class="pillar-when">
         You start it while your schedule is on. If you switch the schedule off while it
         runs, it carries on to the time you set, and you can still change or end it.
-        With the schedule off, switch to Work by hand instead.
-        <a href="#insights">Where the hours show up</a>.
+        With the schedule off, switch to Work by hand instead – unless you are on time
+        off: <span class="new">New</span> while you are away on a holiday you told BAI
+        about, the yellow line is there, and what you set is counted as work during time
+        off. <a href="#insights">Where the hours show up</a>.
       </p>
     </div>
     <figure>
@@ -505,6 +510,10 @@
             finding, if there is one. Tap it to go to its panel. It is the same finding
             the dot on the dashboard's Insights tile points to; from Friday the dot shows
             even if you have not opened Insights.</li>
+        <li><span class="new">New</span> <strong>Break:</strong> when the month
+            has turned heavy, for example <em>3 heavy weeks this month. Plan two days
+            off in the next two weeks</em>. Once a month, on the first look-back after
+            it turns heavy.</li>
       </ul>
       <p>
         Only the lines with something behind them are shown. The notification itself
@@ -532,11 +541,14 @@
     <div class="step-body">
       <h3><span class="num">10</span>A break when your load calls for one <span class="new">New</span></h3>
       <p>
-        BAI looks at your load and, when it gets heavy, says what break would help. It
-        never sends this on its own; you see it when you look: <strong>tap the
-        figures</strong> on the dashboard's bottom card, on the Today, Week or Month
-        tab, or <strong>open a day on Schedule</strong>, and a <em>Break</em> note
-        shows when the load calls for one.
+        BAI looks at your load and, when it gets heavy, says what break would help.
+        You see it when you look: <strong>tap the figures</strong> on the dashboard's
+        bottom card, on the Today, Week or Month tab, or <strong>open a day on
+        Schedule</strong>, and a <em>Break</em> note shows when the load calls for
+        one. <span class="new">New</span> If you would also like to be told when the
+        day's break comes, or the evening a heavy week calls for, turn on
+        <strong>Break alerts</strong> in Controls
+        (<a href="#controls-break-alerts">how</a>). They are off until you turn them on.
       </p>
       <ul>
         <li><strong>A day</strong>: after 2 hours or more back to back (a gap of 10
@@ -562,7 +574,8 @@
         <li><strong>This month</strong>: after several heavy weeks, <em>plan a day
             off in the next two weeks</em>, or two days off when it is heavier. Short
             breaks help more than saving up for one long holiday: the benefit of a
-            holiday fades within about a week of going back.</li>
+            holiday fades within about a week of going back. <span class="new">New</span>
+            The first Friday look-back after the month turns heavy says it too.</li>
         <li><strong>Dates you pick</strong> <span class="new">New</span>: choose a
             range with the calendar button on the dashboard (then tap the figures), or
             check dates on Schedule, and the result says what break those dates call
@@ -577,6 +590,13 @@
             step away from work for 15 minutes</em>; in Life mode simply <em>step
             away for 15 minutes</em>. After Tired, you get the suggestion without the
             button.</li>
+        <li><span class="new">New</span> <strong>Step back</strong>: when your
+            check-ins have been heavy on three or more of your last five work days
+            <em>and</em> the week is heavy too, a card opens over the dashboard. It
+            says what BAI saw, suggests taking something off the week, and reminds
+            you to talk to someone you trust if it keeps feeling like this. It comes
+            once, and only comes back after things have eased and turned heavy
+            again.</li>
       </ul>
       <p class="pillar-when">
         If your check-ins have been heavy for a few days, the breaks come sooner and
@@ -585,7 +605,7 @@
       </p>
     </div>
     <figure>
-      <img src="img/break-line.png" alt="The window that opens from the dashboard's figures on a heavy day, with a Break note reading Step away from work for 15 minutes at 12:30, right after your back-to-back meetings" onerror="shotMissing(this)">
+      <img src="img/break-line.png" alt="The Booked hours page that opens from the dashboard's figures: 4.5 hours booked, 3 events, then a Break note reading Step away from work for 15 minutes at 12:30pm, right after your back-to-back meetings" onerror="shotMissing(this)">
       <img style="margin-top:18px" src="img/break-check-in.png" alt="The status pop-up after a Stressed check-in, with a Break section and a Remind me at 12:30pm button" onerror="shotMissing(this)">
       <figcaption>Tap the figures · after a heavy check-in</figcaption>
     </figure>
@@ -621,6 +641,7 @@
     <li><a href="#pillars-starting-late-or-staying-on">start or finish work early, or later, today</a></li>
     <li><a href="#pillars-your-week-at-the-end-of-it">look back at my week</a></li>
     <li><a href="#pillars-a-break-when-your-load-calls-for-one">know when I need a break</a></li>
+    <li><a href="#controls-break-alerts">be told when it is time for a break</a></li>
     <li><a href="#mood-how-did-yesterday-go">say how yesterday went</a></li>
     <li><a href="#schedule-what-counts">find out why my day looks too full</a></li>
     <li><a href="#alerts-today-is-overloaded">understand an overloaded alert</a></li>
@@ -839,6 +860,13 @@
       </p>
       <p class="why">
         While you are away, BAI stops its mood reminders and skips the weekly look-back.
+      </p>
+      <p class="why">
+        <span class="new">New</span> Your time off is left out of Insights, from the day
+        you switch the schedule off to the day you are back, so a holiday does not pull
+        your figures about. Worked a little anyway? Tap the yellow line on the dashboard;
+        Insights shows it on its own as <em>Work during time off</em>.
+        (<a href="#insights-work-during-time-off">Insights</a>)
       </p>
     </div>
     <figure>
@@ -1142,6 +1170,54 @@
       <figcaption>Connected, with when it last updated</figcaption>
       <img style="margin-top:18px" src="img/event-source.png" alt="The sheet for Team meeting, 10:00am to 11:00am, saying Phone – Work under the time" onerror="shotMissing(this)">
       <figcaption>Tap an event to see its calendar</figcaption>
+    </figure>
+  </div>
+
+  <div class="step" id="controls-break-alerts">
+    <div class="step-body">
+      <h3><span class="num">6</span>Break alerts <span class="new">New</span></h3>
+      <p>
+        The <em>Break</em> note says when your day calls for a break
+        (<a href="#pillars-a-break-when-your-load-calls-for-one">more about
+        breaks</a>). To be told when that moment comes, turn on <strong>Break
+        alerts</strong> under <strong>Breaks</strong> in Controls. They are
+        <strong>off until you turn them on</strong>, and the switch changes only
+        these alerts: your other notifications stay as they are.
+      </p>
+      <ul>
+        <li>The alert comes when the unbooked time the note names starts, and says
+            why and for how long, for example <em>Time for a break – Your
+            back-to-back meetings are over. Step away for 10 minutes – nothing is
+            booked until 12:00</em>.</li>
+        <li>At most one a day, on work days only, and never during time off. Today
+            only while you are in Work mode: switch to Life and today's alert is
+            dropped.</li>
+        <li>It follows your calendar. A meeting added into that time moves the alert
+            or drops it. A moment that went by while BAI could not run is dropped,
+            never told late.</li>
+        <li>If you asked for a <strong>Remind me</strong> after a mood check-in
+            close to the same time, that reminder comes instead, not both.</li>
+        <li><strong>In a heavy week</strong>, when the week's note names an
+            evening to keep free, the alert comes as that evening starts — when your
+            work hours end, or at 18:00 — for example <em>Time to switch off – 2
+            overloaded days this week. Keep this evening free of work</em>. When the
+            note names only a free day off, you are told at 18:00 the evening
+            before: <em>Keep tomorrow free</em>. At most one a week.</li>
+        <li><strong>A heavy month</strong> has no alert of its own, since planning
+            a day off has no set moment. It is a line on your Friday look-back
+            instead (<a href="#pillars-your-week-at-the-end-of-it">the weekly
+            look-back</a>), once a month, whether or not Break alerts are on.</li>
+        <li>With BAI open at that moment, it tells you in the app instead of the
+            lock screen.</li>
+      </ul>
+      <p class="why">
+        The switch shows only while the calendar is on, since the breaks are read
+        from it.
+      </p>
+    </div>
+    <figure>
+      <img src="img/controls-break-alerts.png" alt="Controls with the Breaks section: Only break alerts. Your other notifications stay as they are. The Break alerts switch is on, with the line When your day calls for a break, at the time BAI names" onerror="shotMissing(this)">
+      <figcaption>Breaks in Controls</figcaption>
     </figure>
   </div>
 </section>
@@ -1932,6 +2008,11 @@
         <strong>Tap a day</strong> to see its status, mood, booked hours and time in Work
         mode.
       </p>
+      <p>
+        <span class="new">New</span> Days you took off – the schedule turned off for a holiday – show an umbrella and are
+        left out of every figure on the page. If you worked on one, it is counted on its own,
+        as <strong>Work during time off</strong> under <em>Your personal time</em>.
+      </p>
     </div>
     <figure>
       <img src="img/insights-week.png" alt="Insights showing a bar per day with mood dots plotted across the week">
@@ -2021,7 +2102,7 @@
       <h3><span class="num">5a</span>Your personal time <span class="new">New</span></h3>
       <p>
         What happened while you were in Life mode, over the last 7 days, in one panel
-        with up to three parts. Each part has its own <strong>?</strong>, and you can
+        with up to four parts. Each part has its own <strong>?</strong>, and you can
         tap it to see the days behind it. None of the time is counted in two parts.
       </p>
       <ul>
@@ -2034,6 +2115,11 @@
             next day. It is not part of your work hours. It appears once you have
             recorded some; tap it to see each day, and whether you set the time as you
             worked or reported it the next day.</li>
+        <li id="insights-work-during-time-off"><span class="new">New</span>
+            <strong>Work during time off</strong>: work you recorded with the yellow line
+            on days you <a href="#controls-going-on-holiday">took off</a>. Those days are
+            left out of everything else on the page, so this work is counted here on its
+            own. It appears only once there is some; tap it to see the days.</li>
         <li id="insights-your-own-plans"><strong>Your own plans</strong>: events on
             your days off that you marked as
             <a href="#schedule-your-own-plans-on-a-day-off">one of your own plans</a>.

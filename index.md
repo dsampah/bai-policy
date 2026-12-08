@@ -1,6 +1,6 @@
 # BAI — Privacy Policy
 
-**Last updated:** 30 September 2026
+**Last updated:** 8 December 2026
 
 BAI is a research application used by enrolled participants of a study assessed
 by **Sikt — the Norwegian Agency for Shared Services in Education and Research**
@@ -137,6 +137,12 @@ All of the following is read and stored locally, and is never sent anywhere:
   store off-device, or transmit your calendar
 - **Your work hours** — the schedule you set, and the times BAI switched you
   between Work and Life
+- **Time off** — when you turned your schedule off for a holiday or days off,
+  and the day you said you would be back, so those days can be left out of
+  Insights
+- **Breaks** — when a break alert came, whether you opened it, when you asked
+  to be reminded of a break, when BAI suggested stepping back, and whether
+  Break alerts are on. Only what happened and when, never any wording
 - **Events and calendars you set aside** — if you choose *Don't count this
   event*, or leave a calendar out, BAI remembers that choice on the phone
 - **Calendars you connect by link** — the name you gave each, the
@@ -178,7 +184,7 @@ phone.
 | **Location** | To switch modes when you reach a place you marked |
 | **Location, "all the time"** | To notice that you have arrived at a place you marked while BAI is closed. Without it, arrival is noticed only when you open BAI |
 | **Calendar** | To measure how booked a day is, from the calendars on your phone. Only asked for if you choose *Calendars on this phone*; calendars you connect by link need no permission |
-| **Notifications** | To tell you when a day is booked past what it holds, when your work hours start or end, when you arrive at a place you marked, and when a Work session you timed is over; to deliver the reminders you ask for, such as a reminder to prepare for an event; and to remind you occasionally to check in with your mood, that you are still in Work mode, or to finish a setting |
+| **Notifications** | To tell you when a day is booked past what it holds, when your work hours start or end, when you arrive at a place you marked, and when a Work session you timed is over; to deliver the reminders you ask for, such as a reminder to prepare for an event or a break; if you turn on *Break alerts*, to tell you when your day or week calls for a break; and to remind you occasionally to check in with your mood, that you are still in Work mode, or to finish a setting |
 | **Focus (iPhone)** | Nothing to grant. You add BAI to a Focus in iOS Settings, so that turning that Focus on or off switches Work and Life |
 | **Do Not Disturb access (Android)** | To read whether Do Not Disturb is on, and to turn it on or off when you press BAI's button, so that it can switch Work and Life |
 | **Alarms & reminders (Android)** | To deliver your work-hours alerts on the minute when the screen is off |
