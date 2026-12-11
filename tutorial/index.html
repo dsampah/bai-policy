@@ -99,6 +99,14 @@
     padding:4px 28px 8px;margin:34px 0 10px;box-shadow:0 4px 18px rgba(47,107,96,.14);
   }
   .pillars > h2{color:var(--accent)}
+  .more{margin:14px 0 0;border-top:1px solid var(--line);padding-top:10px}
+  .more summary{
+    cursor:pointer;list-style:none;font-weight:700;font-size:.9rem;color:var(--accent);
+  }
+  .more summary::-webkit-details-marker{display:none}
+  .more summary::before{content:"+ "}
+  .more[open] summary::before{content:"– "}
+  .more[open] summary{margin-bottom:8px}
   .pillar-when{
     display:inline-block;margin-top:12px;padding:7px 14px;border-radius:8px;
     background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:.86rem;
@@ -263,7 +271,7 @@
         <strong>Your move</strong>, the one to act on.
       </p>
       <p>
-        <span class="new">New</span> If the status is not right, tap
+        If the status is not right, tap
         <strong>Not right? Change it ›</strong> under it to pick another
         (<a href="#status-set-it-yourself">Status, step 1</a>). This replaces the
         Status tile the dashboard used to have.
@@ -286,18 +294,21 @@
         accept it, then <strong>tap the arc</strong>. The advice underneath now speaks to
         how you actually feel, not only to what your calendar shows.
       </p>
-      <p>
-        <span class="new">New</span> When the check-in is done, BAI shows your status
-        with one line on top saying what happened to it: <em>Your status changed</em> if
-        you took the suggestion, <em>Your status remained the same</em> if you kept
-        yours, or <em>Your check-in matches your status</em>. The status itself is named
-        right under it. After a
-        heavy check-in it also suggests a break
-        (<a href="#pillars-a-break-when-your-load-calls-for-one">step 10</a>).
-      </p>
       <p class="pillar-when">
         The mood check-in sets the negotiation; the arc tells you how to run it.
       </p>
+      <details class="more">
+        <summary>More detail</summary>
+        <p>
+          When the check-in is done, BAI shows your status
+          with one line on top saying what happened to it: <em>Your status changed</em> if
+          you took the suggestion, <em>Your status remained the same</em> if you kept
+          yours, or <em>Your check-in matches your status</em>. The status itself is named
+          right under it. After a
+          heavy check-in it also suggests a break
+          (<a href="#pillars-a-break-when-your-load-calls-for-one">step 10</a>).
+        </p>
+      </details>
     </div>
     <figure>
       <img src="img/mood-status-match.png" alt="After checking in as Stressed, BAI offers Set to Stretched, or Keep my status" onerror="shotMissing(this)">
@@ -353,14 +364,9 @@
         For something that repeats, like a weekly lecture, choose
         <strong>Remind me before every one</strong> and pick one.
       </p>
-      <p>
-        When it is due, BAI tells you: <em>Coming up Thursday 14:00: 'Board
-        presentation' — don't forget to prepare.</em> On the lock screen when you are
-        away, in the app when it is open. Tap <strong>Open</strong> to see that day.
-      </p>
       <p class="pillar-when">
         Set it the moment you agree to something, so the preparation gets a place in
-        your week too. <a href="#schedule">More on reminders to prepare</a>.
+        your week too. <a href="#schedule-remind-me-to-prepare">More on reminders to prepare</a>.
       </p>
     </div>
     <figure>
@@ -373,7 +379,7 @@
 
   <div class="step" id="pillars-say-when-you-work-outside-your">
     <div class="step-body">
-      <h3><span class="num">6</span>Say when you work outside your hours <span class="new">New</span></h3>
+      <h3><span class="num">6</span>Say when you work outside your hours</h3>
       <p>
         Working outside your working hours or over the weekend, on something that is
         not in your calendar? On the dashboard in Life mode, tap the yellow line
@@ -386,27 +392,30 @@
         time, it moves to Heads-down and back. Tap the line again to change the time or
         end it. Stretched and Unavailable are left as you set them.
       </p>
-      <p>
-        Forgot to say? When something suggests you worked, BAI asks the next day:
-        <em>Did you work outside your hours yesterday?</em> Your answer only saves the hours.
-        <span class="new">New</span> On a Monday it asks about the weekend, and your answer
-        is what tells Insights whether a busy weekend was work: hours count it as worked,
-        <strong>None</strong> as not work.
-        If you already set the time with the yellow line, it does not ask again.
-      </p>
-      <p>
-        Answer <strong>None</strong> three times in a row for the same weekday and BAI
-        skips that weekday the next week, then asks again. Work you set with the yellow
-        line on any day brings the question back straight away.
-      </p>
-      <p class="pillar-when">
-        You start it while your schedule is on. If you switch the schedule off while it
-        runs, it carries on to the time you set, and you can still change or end it.
-        With the schedule off, switch to Work by hand instead – unless you are on time
-        off: <span class="new">New</span> while you are away on a holiday you told BAI
-        about, the yellow line is there, and what you set is counted as work during time
-        off. <a href="#insights">Where the hours show up</a>.
-      </p>
+      <details class="more">
+        <summary>More detail</summary>
+        <p>
+          Forgot to say? When something suggests you worked, BAI asks the next day:
+          <em>Did you work outside your hours yesterday?</em> Your answer only saves the hours.
+          On a Monday it asks about the weekend, and your answer
+          is what tells Insights whether a busy weekend was work: hours count it as worked,
+          <strong>None</strong> as not work.
+          If you already set the time with the yellow line, it does not ask again.
+        </p>
+        <p>
+          Answer <strong>None</strong> three times in a row for the same weekday and BAI
+          skips that weekday the next week, then asks again. Work you set with the yellow
+          line on any day brings the question back straight away.
+        </p>
+        <p class="pillar-when">
+          You start it while your schedule is on. If you switch the schedule off while it
+          runs, it carries on to the time you set, and you can still change or end it.
+          With the schedule off, switch to Work by hand instead – unless you are on time
+          off: while you are away on a holiday you told BAI
+          about, the yellow line is there, and what you set is counted as work during time
+          off. <a href="#insights">Where the hours show up</a>.
+        </p>
+      </details>
     </div>
     <figure>
       <img src="img/outside-work.png" alt="The Working outside your hours sheet, with a slider set to 2 hours and a Start button" onerror="shotMissing(this)">
@@ -416,22 +425,13 @@
 
   <div class="step" id="pillars-see-what-your-hours-are-made-of">
     <div class="step-body">
-      <h3><span class="num">7</span>See what your hours are made of <span class="new">New</span></h3>
+      <h3><span class="num">7</span>See what your hours are made of</h3>
       <p>
         On the dashboard, tap the figures on the bottom card (or the sentence under
         them, which ends in <em>›</em>). BAI shows the events behind the number on a
         page of their own. Swipe left or right, or use the switch at the top, to move
         between <strong>Today</strong>, <strong>Week</strong> and
         <strong>Month</strong>.
-      </p>
-      <p>
-        Under the total it says how full the stretch is, in the same words and colour
-        as the dashboard: <em>Today is filling up. A good day to say NO.</em> Leave an
-        event out and it updates there and then.
-      </p>
-      <p>
-        You can sort the list, and tap an event that has not ended yet to leave it
-        out or set a reminder to prepare.
       </p>
       <p class="pillar-when">
         If the figures you tap are overloaded, the capacity page opens instead.
@@ -446,7 +446,7 @@
 
   <div class="step" id="pillars-starting-late-or-staying-on">
     <div class="step-body">
-      <h3><span class="num">8</span>Starting early, starting late or staying on? <span class="new">New</span></h3>
+      <h3><span class="num">8</span>Starting early, starting late or staying on?</h3>
       <p>
         With <strong>Fixed hours</strong> or <strong>Custom hours</strong>, your schedule
         sets your mode. You can still move today's start or end, for
@@ -460,21 +460,9 @@
         <li>While you are working, BAI asks <em>Finish work now?</em> Tap
             <strong>Finish now</strong> and you are in Life straight away.</li>
       </ul>
-      <p><strong>30 minutes before</strong> work starts and ends with Fixed hours, and
+      <p><span class="new">New</span> <strong>30 minutes before</strong> work starts and ends with Fixed hours, and
         <strong>15 minutes before</strong> with Custom hours, BAI tells you:
         <em>Work starts at 9:00</em>, <em>Work ends at 17:00</em>.</p>
-      <ul>
-        <li>On the lock screen, the notification has three buttons:
-            <strong>+15 min</strong>, <strong>+30 min</strong> and <strong>+1 h</strong>.
-            On an iPhone, <strong>press and hold</strong> the notification to see them;
-            on Android they show straight away. Tapping one opens BAI and moves that
-            start or end later.</li>
-        <li>Tap the notification itself and BAI asks <em>Start now or later?</em> or
-            <em>Finish now or stay longer?</em>, with <strong>Start now</strong> or
-            <strong>Finish now</strong> above the same three choices.</li>
-        <li>With BAI open, the same note comes as a banner with a
-            <strong>Change</strong> button.</li>
-      </ul>
       <p>
         Starting later keeps you in Life until then. Starting early or staying longer
         keeps you in Work, and that time counts as work you chose. Finishing early is
@@ -488,6 +476,21 @@
         <a href="#pillars-say-when-you-work-outside-your">Working outside your hours</a>
         instead. <a href="#alerts-mode-switches-and-reminders">More about these notices</a>.
       </p>
+      <details class="more">
+        <summary>More detail</summary>
+        <ul>
+          <li>On the lock screen, the notification has three buttons:
+              <strong>+15 min</strong>, <strong>+30 min</strong> and <strong>+1 h</strong>.
+              On an iPhone, <strong>press and hold</strong> the notification to see them;
+              on Android they show straight away. Tapping one opens BAI and moves that
+              start or end later.</li>
+          <li>Tap the notification itself and BAI asks <em>Start now or later?</em> or
+              <em>Finish now or stay longer?</em>, with <strong>Start now</strong> or
+              <strong>Finish now</strong> above the same three choices.</li>
+          <li>With BAI open, the same note comes as a banner with a
+              <strong>Change</strong> button.</li>
+        </ul>
+      </details>
     </div>
     <figure>
       <img src="img/finish-now.png" alt="The Finish work now? sheet in BAI, opened from the mode chip, saying Work ends at 9:16pm, with a Finish now choice" onerror="shotMissing(this)">
@@ -499,7 +502,7 @@
 
   <div class="step" id="pillars-your-week-at-the-end-of-it">
     <div class="step-body">
-      <h3><span class="num">9</span>Your week, at the end of it <span class="new">New</span></h3>
+      <h3><span class="num">9</span>Your week, at the end of it</h3>
       <p>
         At 16:00 on your last work day of the week (Friday, for most people), BAI sends
         <em>Your week in BAI</em>. Tap it, or <strong>See it</strong> if BAI is open, and
@@ -510,11 +513,11 @@
         <li>hours you worked outside your hours, and Work mode past your schedule,</li>
         <li>the status you were in most,</li>
         <li>how you felt on average,</li>
-        <li><span class="new">New</span> <strong>Stands out:</strong> the week's main
+        <li><strong>Stands out:</strong> the week's main
             finding, if there is one. Tap it to go to its panel. It is the same finding
             the dot on the dashboard's Insights tile points to; from Friday the dot shows
             even if you have not opened Insights.</li>
-        <li><span class="new">New</span> <strong>Break:</strong> when the month
+        <li><strong>Break:</strong> when the month
             has turned heavy, for example <em>3 heavy weeks this month. Plan two days
             off in the next two weeks</em>. Once a month, on the first look-back after
             it turns heavy.</li>
@@ -525,22 +528,25 @@
             last look-back, when the coming month already looks heavy: <em>Next month
             looks heavy: 3 heavy weeks. Plan a day or two off in it</em>.</li>
       </ul>
-      <p>
-        Only the lines with something behind them are shown. The notification itself
-        has no figures: it is sent with BAI closed, so the numbers are worked out
-        when you open it.
-      </p>
-      <p>
-        <span class="new">New</span> While the card is on top, Insights does not say
-        the same thing twice: the part of the page below that a line repeats steps
-        aside, and so does the <em>What stands out</em> card for the week's main
-        finding. Everything is back the next time you open Insights.
-      </p>
-      <p class="pillar-when">
-        It comes whether your schedule is on or off. It skips a week with too little
-        in it (fewer than two days with work, a check-in or a status change) and the
-        weeks you are on holiday.
-      </p>
+      <details class="more">
+        <summary>More detail</summary>
+        <p>
+          Only the lines with something behind them are shown. The notification itself
+          has no figures: it is sent with BAI closed, so the numbers are worked out
+          when you open it.
+        </p>
+        <p>
+          While the card is on top, Insights does not say
+          the same thing twice: the part of the page below that a line repeats steps
+          aside, and so does the <em>What stands out</em> card for the week's main
+          finding. Everything is back the next time you open Insights.
+        </p>
+        <p class="pillar-when">
+          It comes whether your schedule is on or off. It skips a week with too little
+          in it (fewer than two days with work, a check-in or a status change) and the
+          weeks you are on holiday.
+        </p>
+      </details>
     </div>
     <figure>
       <img src="img/look-back-card.png" alt="Insights with the Your last 7 days card on top: 2 overloaded days, 3 hours worked outside your hours, Mostly Busy, and the average mood" onerror="shotMissing(this)">
@@ -549,70 +555,73 @@
   </div>
   <div class="step" id="pillars-a-break-when-your-load-calls-for-one">
     <div class="step-body">
-      <h3><span class="num">10</span>A break when your load calls for one <span class="new">New</span></h3>
+      <h3><span class="num">10</span>A break when your load calls for one</h3>
       <p>
         BAI looks at your load and, when it gets heavy, says what break would help.
         You see it when you look: <strong>tap the figures</strong> on the dashboard's
         bottom card, on the Today, Week or Month tab, or <strong>open a day on
         Schedule</strong>, and a <em>Break</em> note shows when the load calls for
-        one. <span class="new">New</span> <strong>Break alerts</strong> also tell
+        one. <strong>Break alerts</strong> also tell
         you when the day's break comes, and the evening a heavy week calls for.
         They are on unless you turn them off in Controls
         (<a href="#controls-break-alerts">how</a>).
       </p>
-      <ul>
-        <li><strong>A day</strong>: after 2 hours or more back to back (a gap of 10
-            minutes already counts as a break), on a filling-up day, or on a long or
-            overloaded day. The length follows the load: 10 minutes after 2 hours
-            back to back, up to 20 after 4 hours or more; 20 for an 8-hour day, 30
-            for an overloaded one, 45 for 10 hours or more. For example <em>step away
-            from work for 15 minutes at 12:30, right after your back-to-back
-            meetings</em>. The time it looks at is the gaps between your events — nothing
-            booked, not nothing to do — whatever
-            schedule you use, and it never suggests more minutes than the gap holds.
-            Today in Work mode it says <em>step away from work</em>; in Life mode,
-            and for days ahead, just <em>step away</em>. A stretch that ends your day
-            gets nothing (the evening is the break), and days off get no break
-            notes.</li>
-        <li><strong>This week</strong>: after two overloaded days, 4 hours or more of
-            work outside your hours, or 55 hours or more booked, it says what it saw
-            and names an evening still free, for example <em>6.5h worked outside
-            your hours this week. Keep Thursday evening free of work</em>. When the
-            week is well over, it names a free day off as well. This can show even
-            in a week the card calls balanced, because the card goes by your average
-            load.</li>
-        <li><strong>This month</strong>: after several heavy weeks, <em>plan a day
-            off in the next two weeks</em>, or two days off when it is heavier. Short
-            breaks help more than saving up for one long holiday: the benefit of a
-            holiday fades within about a week of going back. <span class="new">New</span>
-            The first Friday look-back after the month turns heavy says it too.</li>
-        <li><strong>Dates you pick</strong> <span class="new">New</span>: choose a
-            range with the calendar button on the dashboard (then tap the figures), or
-            check dates on Schedule, and the result says what break those dates call
-            for, for example <em>3 overloaded days in these dates. Keep Mon 9 Nov
-            evening and Sat 14 Nov free of work</em>, or <em>These dates are filling
-            up. Keep Mon 9 Nov evening free of work</em>. Nothing for dates that have
-            gone.</li>
-        <li><strong>After a mood check-in</strong> of Stressed, Overwhelmed or Burned
-            out on a work day, the status that opens suggests your next unbooked time,
-            with <strong>Remind me at …</strong>. Tap it and BAI reminds you then, on
-            the lock screen or in the app. In Work mode it reads <em>Take a break …
-            step away from work for 15 minutes</em>; in Life mode simply <em>step
-            away for 15 minutes</em>. After Tired, you get the suggestion without the
-            button.</li>
-        <li><span class="new">New</span> <strong>Step back</strong>: when your
-            check-ins have been heavy on three or more of your last five work days
-            <em>and</em> the week is heavy too, a card opens over the dashboard. It
-            says what BAI saw, suggests taking something off the week, and reminds
-            you to talk to someone you trust if it keeps feeling like this. It comes
-            once, and only comes back after things have eased and turned heavy
-            again.</li>
-      </ul>
-      <p class="pillar-when">
-        If your check-ins have been heavy for a few days, the breaks come sooner and
-        today's and tomorrow's run a step longer. On a Partly available arrangement
-        the hours scale with your level. Nothing shows when your load is ordinary.
-      </p>
+      <details class="more">
+        <summary>More detail</summary>
+        <ul>
+          <li><strong>A day</strong>: after 2 hours or more back to back (a gap of 10
+              minutes already counts as a break), on a filling-up day, or on a long or
+              overloaded day. The length follows the load: 10 minutes after 2 hours
+              back to back, up to 20 after 4 hours or more; 20 for an 8-hour day, 30
+              for an overloaded one, 45 for 10 hours or more. For example <em>step away
+              from work for 15 minutes at 12:30, right after your back-to-back
+              meetings</em>. The time it looks at is the gaps between your events — nothing
+              booked, not nothing to do — whatever
+              schedule you use, and it never suggests more minutes than the gap holds.
+              Today in Work mode it says <em>step away from work</em>; in Life mode,
+              and for days ahead, just <em>step away</em>. A stretch that ends your day
+              gets nothing (the evening is the break), and days off get no break
+              notes.</li>
+          <li><strong>This week</strong>: after two overloaded days, 4 hours or more of
+              work outside your hours, or 55 hours or more booked, it says what it saw
+              and names an evening still free, for example <em>6.5h worked outside
+              your hours this week. Keep Thursday evening free of work</em>. When the
+              week is well over, it names a free day off as well. This can show even
+              in a week the card calls balanced, because the card goes by your average
+              load.</li>
+          <li><strong>This month</strong>: after several heavy weeks, <em>plan a day
+              off in the next two weeks</em>, or two days off when it is heavier. Short
+              breaks help more than saving up for one long holiday: the benefit of a
+              holiday fades within about a week of going back.
+              The first Friday look-back after the month turns heavy says it too.</li>
+          <li><strong>Dates you pick</strong>: choose a
+              range with the calendar button on the dashboard (then tap the figures), or
+              check dates on Schedule, and the result says what break those dates call
+              for, for example <em>3 overloaded days in these dates. Keep Mon 9 Nov
+              evening and Sat 14 Nov free of work</em>, or <em>These dates are filling
+              up. Keep Mon 9 Nov evening free of work</em>. Nothing for dates that have
+              gone.</li>
+          <li><strong>After a mood check-in</strong> of Stressed, Overwhelmed or Burned
+              out on a work day, the status that opens suggests your next unbooked time,
+              with <strong>Remind me at …</strong>. Tap it and BAI reminds you then, on
+              the lock screen or in the app. In Work mode it reads <em>Take a break …
+              step away from work for 15 minutes</em>; in Life mode simply <em>step
+              away for 15 minutes</em>. After Tired, you get the suggestion without the
+              button.</li>
+          <li><strong>Step back</strong>: when your
+              check-ins have been heavy on three or more of your last five work days
+              <em>and</em> the week is heavy too, a card opens over the dashboard. It
+              says what BAI saw, suggests taking something off the week, and reminds
+              you to talk to someone you trust if it keeps feeling like this. It comes
+              once, and only comes back after things have eased and turned heavy
+              again.</li>
+        </ul>
+        <p class="pillar-when">
+          If your check-ins have been heavy for a few days, the breaks come sooner and
+          today's and tomorrow's run a step longer. On a Partly available arrangement
+          the hours scale with your level. Nothing shows when your load is ordinary.
+        </p>
+      </details>
     </div>
     <figure>
       <img src="img/break-line.png" alt="The Booked hours page that opens from the dashboard's figures: 4.5 hours booked, 3 events, then a Break note reading Step away from work for 15 minutes at 12:30pm, right after your back-to-back meetings" onerror="shotMissing(this)">
@@ -720,37 +729,40 @@
 
   <div class="step" id="home-now-and-next">
     <div class="step-body">
-      <h3><span class="num">·</span>Now and next, at a glance <span class="new">New</span></h3>
+      <h3><span class="num">·</span>Now and next, at a glance</h3>
       <p>
         The right of the Schedule tile shows the event you are in now and the one
         after it. It moves on by itself as events start and end.
       </p>
-      <ul>
-        <li><strong>NOW</strong> is the event you are in, with when it ends and a bar
-            for how far through it you are — or <em>Nothing booked</em>, with when the
-            next one starts. BAI only says what your calendar shows: nothing booked is
-            not the same as nothing to do.</li>
-        <li><strong>NEXT</strong> is the next event today, with when it starts. When
-            nothing more is on today, it shows tomorrow's first event.</li>
-        <li><strong>Two events at once?</strong> It shows the one that counts. An event
-            you have left out (<a href="#schedule-set-an-event-aside-dont-count">Don't
-            count this event</a>) shows only while nothing that counts is on: if a
-            counted meeting starts during it, the box switches to the meeting, and back
-            when the meeting ends.</li>
-        <li><strong>SET BY YOUR MOOD</strong> takes Next's place when your last
-            check-in set your status
-            (<a href="#pillars-tell-bai-how-you-feel">Daily use, step 2</a>).</li>
-        <li><strong>On a day with nothing booked</strong>, it says so, with the mood you
-            checked in today under it.</li>
-        <li><strong>With your calendar off</strong>, it shows your mood instead —
-            and whether it is setting your status. With no check-in today, it asks
-            <em>How are you feeling? ›</em>: tap it to check in.</li>
-      </ul>
-      <div class="callout">
-        On a small phone, or with large text, the box leaves out the bar and then
-        shortens the lower line rather than making the words smaller. Tap the tile to
-        open Schedule for the whole day.
-      </div>
+      <details class="more">
+        <summary>More detail</summary>
+        <ul>
+          <li><strong>NOW</strong> is the event you are in, with when it ends and a bar
+              for how far through it you are — or <em>Nothing booked</em>, with when the
+              next one starts. BAI only says what your calendar shows: nothing booked is
+              not the same as nothing to do.</li>
+          <li><strong>NEXT</strong> is the next event today, with when it starts. When
+              nothing more is on today, it shows tomorrow's first event.</li>
+          <li><strong>Two events at once?</strong> It shows the one that counts. An event
+              you have left out (<a href="#schedule-set-an-event-aside-dont-count">Don't
+              count this event</a>) shows only while nothing that counts is on: if a
+              counted meeting starts during it, the box switches to the meeting, and back
+              when the meeting ends.</li>
+          <li><strong>SET BY YOUR MOOD</strong> takes Next's place when your last
+              check-in set your status
+              (<a href="#pillars-tell-bai-how-you-feel">Daily use, step 2</a>).</li>
+          <li><strong>On a day with nothing booked</strong>, it says so, with the mood you
+              checked in today under it.</li>
+          <li><strong>With your calendar off</strong>, it shows your mood instead —
+              and whether it is setting your status. With no check-in today, it asks
+              <em>How are you feeling? ›</em>: tap it to check in.</li>
+        </ul>
+        <div class="callout">
+          On a small phone, or with large text, the box leaves out the bar and then
+          shortens the lower line rather than making the words smaller. Tap the tile to
+          open Schedule for the whole day.
+        </div>
+      </details>
     </div>
     <figure>
       <img src="img/dashboard-now-next.png" alt="The Schedule tile with Now: Team sync, to 9:30pm, and Next: Design review at 10:00pm" onerror="shotMissing(this)">
@@ -762,7 +774,7 @@
 
   <div class="step" id="home-what-the-hours-are-made-of">
     <div class="step-body">
-      <h3><span class="num">·</span>See what the hours are made of <span class="new">New</span></h3>
+      <h3><span class="num">·</span>See what the hours are made of</h3>
       <p>
         Tap the figures on the bottom card, or the sentence under them (it ends in
         <em>›</em>), to see what is behind the number. The <strong>Booked hours</strong>
@@ -792,22 +804,25 @@
 
   <div class="step" id="home-a-week-or-a-month-of-hours">
     <div class="step-body">
-      <h3><span class="num">·</span>A week or a month of hours <span class="new">New</span></h3>
+      <h3><span class="num">·</span>A week or a month of hours</h3>
       <p>
         On <strong>Week</strong> and <strong>Month</strong>, the page also shows the
         days. Days you picked on the calendar open the same page without the switch,
         and one picked day opens in a small window over the dashboard.
       </p>
-      <ul>
-        <li><strong>One box per day</strong>, in that day's colour: the deeper the
-            colour, the fuller the day.</li>
-        <li><strong>Tap a box</strong> to see only that day's events; tap it again for
-            all of them.</li>
-        <li>The same line says how full the stretch is: <em>This week is filling up.
-            A good week to say NO.</em></li>
-        <li>The list sorts and answers to a tap the same way as the day window. A long
-            list shows the first eight, with <strong>Show all</strong> under them.</li>
-      </ul>
+      <details class="more">
+        <summary>More detail</summary>
+        <ul>
+          <li><strong>One box per day</strong>, in that day's colour: the deeper the
+              colour, the fuller the day.</li>
+          <li><strong>Tap a box</strong> to see only that day's events; tap it again for
+              all of them.</li>
+          <li>The same line says how full the stretch is: <em>This week is filling up.
+              A good week to say NO.</em></li>
+          <li>The list sorts and answers to a tap the same way as the day window. A long
+              list shows the first eight, with <strong>Show all</strong> under them.</li>
+        </ul>
+      </details>
     </div>
     <figure>
       <img src="img/stats-week.png" alt="The Booked hours page on Week, with the switch at the top, a coloured box for each day and the week's events listed below" onerror="shotMissing(this)">
@@ -836,10 +851,13 @@
         Tap the day letters to pick your working days — selected days are filled in.
         Weekends are off by default.
       </p>
-      <p class="why">
-        Turn the schedule off on holidays and days off. BAI then leaves your mode
-        alone until the schedule is back on.
-      </p>
+      <details class="more">
+        <summary>More detail</summary>
+        <p class="why">
+          Turn the schedule off on holidays and days off. BAI then leaves your mode
+          alone until the schedule is back on.
+        </p>
+      </details>
     </div>
     <figure>
       <img src="img/controls-schedule.png" alt="Controls screen with the Schedule switch on and Monday to Friday selected">
@@ -849,7 +867,7 @@
 
   <div class="step" id="controls-going-on-holiday">
     <div class="step-body">
-      <h3><span class="num">1a</span>Going on holiday? Tell BAI when you are back <span class="new">New</span></h3>
+      <h3><span class="num">1a</span>Going on holiday? Tell BAI when you are back</h3>
       <p>
         Switching the schedule off asks <strong>Turning your schedule off</strong>, with
         two answers:
@@ -864,20 +882,23 @@
         <li><strong>I'll switch modes myself</strong>: the schedule goes off and stays
             off until you turn it on. No reminders.</li>
       </ul>
-      <p>
-        Close the question without answering and the schedule stays on. Coming back
-        early? Switch the schedule on yourself; that ends the time off.
-      </p>
-      <p class="why">
-        While you are away, BAI stops its mood reminders and skips the weekly look-back.
-      </p>
-      <p class="why">
-        <span class="new">New</span> Your time off is left out of Insights, from the day
-        you switch the schedule off to the day you are back, so a holiday does not pull
-        your figures about. Worked a little anyway? Tap the yellow line on the dashboard;
-        Insights shows it on its own as <em>Work during time off</em>.
-        (<a href="#insights-work-during-time-off">Insights</a>)
-      </p>
+      <details class="more">
+        <summary>More detail</summary>
+        <p>
+          Close the question without answering and the schedule stays on. Coming back
+          early? Switch the schedule on yourself; that ends the time off.
+        </p>
+        <p class="why">
+          While you are away, BAI stops its mood reminders and skips the weekly look-back.
+        </p>
+        <p class="why">
+          Your time off is left out of Insights, from the day
+          you switch the schedule off to the day you are back, so a holiday does not pull
+          your figures about. Worked a little anyway? Tap the yellow line on the dashboard;
+          Insights shows it on its own as <em>Work during time off</em>.
+          (<a href="#insights-work-during-time-off">Insights</a>)
+        </p>
+      </details>
     </div>
     <figure>
       <img src="img/schedule-off-question.png" alt="The Turning your schedule off sheet, with Holiday or days off and I'll switch modes myself" onerror="shotMissing(this)">
@@ -894,18 +915,21 @@
         <strong>How long are you working for?</strong> — pick 1, 2 or 4 hours, the rest
         of today, or choose a time of your own.
       </p>
-      <ul>
-        <li>BAI switches you back to <strong>Life on its own</strong> when the time is
-            up — unless you have turned the schedule back on by then, in which case the
-            schedule takes over instead and the timer is dropped.</li>
-        <li><strong>Not sure — I'll switch it myself</strong> skips the timer
-            entirely. Work mode is still set, and it is yours to switch back whenever you
-            like — same as before this existed.</li>
-      </ul>
-      <p class="why">
-        For anyone who manages Work and Life by hand and sometimes forgets to switch
-        back — set a length once, and BAI remembers for you.
-      </p>
+      <details class="more">
+        <summary>More detail</summary>
+        <ul>
+          <li>BAI switches you back to <strong>Life on its own</strong> when the time is
+              up — unless you have turned the schedule back on by then, in which case the
+              schedule takes over instead and the timer is dropped.</li>
+          <li><strong>Not sure — I'll switch it myself</strong> skips the timer
+              entirely. Work mode is still set, and it is yours to switch back whenever you
+              like — same as before this existed.</li>
+        </ul>
+        <p class="why">
+          For anyone who manages Work and Life by hand and sometimes forgets to switch
+          back — set a length once, and BAI remembers for you.
+        </p>
+      </details>
     </div>
     <figure>
       <img src="img/work-session-prompt.png" alt="The How long are you working for prompt, with 1 hour, 2 hours, 4 hours, Rest of today and Choose a time" onerror="shotMissing(this)">
@@ -965,22 +989,25 @@
         8:00–11:00 in the evening. Tap <strong>Remove this block</strong> on any you no
         longer want.
       </p>
-      <ul>
-        <li>Up to <strong>three blocks</strong> a day, so you are not flooded with alerts.
-            (A day you set up earlier with four keeps them.)</li>
-        <li>Blocks cannot overlap, and need <strong>at least 15 minutes</strong> between
-            them — the break you meant to take.</li>
-        <li><strong>Copy [day] to other days</strong> saves setting the same day up
-            again.</li>
-        <li>A block can run <strong>past midnight</strong> if the next day is a working
-            day. If it is not, BAI tells you why it will not save; tick the next day
-            first.</li>
-        <li>A fresh install starts with one block, 9:00–5:00.</li>
-      </ul>
-      <p class="why">
-        BAI is in Work mode during every block and in Life mode between them, so a
-        forgotten manual switch does not leave you at work all evening.
-      </p>
+      <details class="more">
+        <summary>More detail</summary>
+        <ul>
+          <li>Up to <strong>three blocks</strong> a day, so you are not flooded with alerts.
+              (A day you set up earlier with four keeps them.)</li>
+          <li>Blocks cannot overlap, and need <strong>at least 15 minutes</strong> between
+              them — the break you meant to take.</li>
+          <li><strong>Copy [day] to other days</strong> saves setting the same day up
+              again.</li>
+          <li>A block can run <strong>past midnight</strong> if the next day is a working
+              day. If it is not, BAI tells you why it will not save; tick the next day
+              first.</li>
+          <li>A fresh install starts with one block, 9:00–5:00.</li>
+        </ul>
+        <p class="why">
+          BAI is in Work mode during every block and in Life mode between them, so a
+          forgotten manual switch does not leave you at work all evening.
+        </p>
+      </details>
     </div>
     <figure>
       <img src="img/controls-custom-blocks.png" alt="The page for one day, listing three work blocks with an Add a block button" onerror="shotMissing(this)">
@@ -1093,20 +1120,23 @@
         BAI only ever <em>reads</em> your calendars. It never adds, edits or deletes
         anything.
       </p>
-      <p class="why">
-        With the switch off, the Schedule and the dashboard say
-        <em>Calendar is off</em>. With it on but no calendar chosen yet, they say
-        <em>No calendar connected</em>. Either one takes you straight here.
-      </p>
-      <p>
-        <strong>Switching it off</strong> <span class="new">New</span>: BAI first says
-        what changes. Your status no longer follows your meetings, and there are no
-        overloaded-day alerts or reminders to prepare. From then on your
-        <strong>mood check-ins</strong> are what BAI goes on, so check in often; with
-        your schedule on, BAI reminds you after two work days without one. Choose
-        <strong>Turn calendar off</strong>, or <strong>Keep it on</strong> to change
-        your mind.
-      </p>
+      <details class="more">
+        <summary>More detail</summary>
+        <p class="why">
+          With the switch off, the Schedule and the dashboard say
+          <em>Calendar is off</em>. With it on but no calendar chosen yet, they say
+          <em>No calendar connected</em>. Either one takes you straight here.
+        </p>
+        <p>
+          <strong>Switching it off</strong>: BAI first says
+          what changes. Your status no longer follows your meetings, and there are no
+          overloaded-day alerts or reminders to prepare. From then on your
+          <strong>mood check-ins</strong> are what BAI goes on, so check in often; with
+          your schedule on, BAI reminds you after two work days without one. Choose
+          <strong>Turn calendar off</strong>, or <strong>Keep it on</strong> to change
+          your mind.
+        </p>
+      </details>
     </div>
     <figure>
       <img src="img/controls-calendar.png" alt="Controls screen with the Calendar switch on, and beneath it Calendars on this phone and Connected calendars" onerror="shotMissing(this)">
@@ -1165,13 +1195,16 @@
             <em>Linked calendar – Holidays</em> for one you connected. The same event
             in two calendars is shown and counted once, and names both.</li>
       </ul>
-      <p class="why">
-        The link goes straight from your calendar service to your phone, and stays in
-        BAI — it is not added to your phone's Calendar app, and nothing is sent to the
-        study. Anyone holding the link can read that calendar, so keep it to
-        yourself; resetting it in your calendar service disconnects it. For a work
-        calendar, check that your workplace allows sharing it this way.
-      </p>
+      <details class="more">
+        <summary>More detail</summary>
+        <p class="why">
+          The link goes straight from your calendar service to your phone, and stays in
+          BAI — it is not added to your phone's Calendar app, and nothing is sent to the
+          study. Anyone holding the link can read that calendar, so keep it to
+          yourself; resetting it in your calendar service disconnects it. For a work
+          calendar, check that your workplace allows sharing it this way.
+        </p>
+      </details>
     </div>
     <figure>
       <img src="img/connected-add.png" alt="Adding a Proton calendar: where to find the link, the link pasted, named Holidays, and the Connect button" onerror="shotMissing(this)">
@@ -1190,42 +1223,45 @@
         The <em>Break</em> note says when your day calls for a break
         (<a href="#pillars-a-break-when-your-load-calls-for-one">more about
         breaks</a>). <strong>Break alerts</strong> tell you when that moment
-        comes. They are <strong>on unless you turn them off</strong> under
+        comes. <span class="new">New</span> They are <strong>on unless you turn them off</strong> under
         <strong>Breaks</strong> in Controls, and the switch changes only these
         alerts: your other notifications stay as they are.
       </p>
-      <ul>
-        <li>The alert comes when the unbooked time the note names starts, and says
-            why and for how long, for example <em>Time for a break – Your
-            back-to-back meetings are over. Step away for 10 minutes – nothing is
-            booked until 12:00</em>.</li>
-        <li>At most one a day, on work days only, and never during time off. Today
-            only while you are in Work mode: switch to Life and today's alert is
-            dropped.</li>
-        <li>It follows your calendar. A meeting added into that time moves the alert
-            or drops it. A moment that went by while BAI could not run is dropped,
-            never told late.</li>
-        <li>If you asked for a <strong>Remind me</strong> after a mood check-in
-            close to the same time, that reminder comes instead, not both.</li>
-        <li><strong>In a heavy week</strong>, when the week's note names an
-            evening to keep free, the alert comes as that evening starts — when your
-            work hours end, or at 18:00 — for example <em>Time to switch off – 2
-            overloaded days ahead this week. Keep this evening free of work</em>.
-            It says whether the overloaded days are still ahead or earlier in
-            the week. When the
-            note names only a free day off, you are told at 18:00 the evening
-            before: <em>Keep tomorrow free</em>. At most one a week.</li>
-        <li><strong>A heavy month</strong> has no alert of its own, since planning
-            a day off has no set moment. It is a line on your Friday look-back
-            instead (<a href="#pillars-your-week-at-the-end-of-it">the weekly
-            look-back</a>), once a month, whether or not Break alerts are on.</li>
-        <li>With BAI open at that moment, it tells you in the app instead of the
-            lock screen.</li>
-      </ul>
-      <p class="why">
-        The switch shows only while the calendar is on, since the breaks are read
-        from it.
-      </p>
+      <details class="more">
+        <summary>More detail</summary>
+        <ul>
+          <li>The alert comes when the unbooked time the note names starts, and says
+              why and for how long, for example <em>Time for a break – Your
+              back-to-back meetings are over. Step away for 10 minutes – nothing is
+              booked until 12:00</em>.</li>
+          <li>At most one a day, on work days only, and never during time off. Today
+              only while you are in Work mode: switch to Life and today's alert is
+              dropped.</li>
+          <li>It follows your calendar. A meeting added into that time moves the alert
+              or drops it. A moment that went by while BAI could not run is dropped,
+              never told late.</li>
+          <li>If you asked for a <strong>Remind me</strong> after a mood check-in
+              close to the same time, that reminder comes instead, not both.</li>
+          <li><strong>In a heavy week</strong>, when the week's note names an
+              evening to keep free, the alert comes as that evening starts — when your
+              work hours end, or at 18:00 — for example <em>Time to switch off – 2
+              overloaded days ahead this week. Keep this evening free of work</em>.
+              It says whether the overloaded days are still ahead or earlier in
+              the week. When the
+              note names only a free day off, you are told at 18:00 the evening
+              before: <em>Keep tomorrow free</em>. At most one a week.</li>
+          <li><strong>A heavy month</strong> has no alert of its own, since planning
+              a day off has no set moment. It is a line on your Friday look-back
+              instead (<a href="#pillars-your-week-at-the-end-of-it">the weekly
+              look-back</a>), once a month, whether or not Break alerts are on.</li>
+          <li>With BAI open at that moment, it tells you in the app instead of the
+              lock screen.</li>
+        </ul>
+        <p class="why">
+          The switch shows only while the calendar is on, since the breaks are read
+          from it.
+        </p>
+      </details>
     </div>
     <figure>
       <img src="img/controls-break-alerts.png" alt="Controls with the Breaks section: Only break alerts. Your other notifications stay as they are. The Break alerts switch is on, with the line When your day calls for a break, at the time BAI names" onerror="shotMissing(this)">
@@ -1254,11 +1290,14 @@
         little booked can still be full of work.
       </p>
       <p>Underneath it: hours booked, and how many events that is.</p>
-      <div class="callout">
-        The percentage is measured against <strong>eight focus hours</strong>, not the
-        twenty-four on the clock — the point is how much attention the day has left,
-        not how much time exists.
-      </div>
+      <details class="more">
+        <summary>More detail</summary>
+        <div class="callout">
+          The percentage is measured against <strong>eight focus hours</strong>, not the
+          twenty-four on the clock — the point is how much attention the day has left,
+          not how much time exists.
+        </div>
+      </details>
     </div>
     <figure>
       <img src="img/schedule-today.png" alt="Schedule screen showing a 56 percent ring, Balanced, 4.5 hours booked across 3 events">
@@ -1279,7 +1318,7 @@
         Finished ones are struck through.
       </p>
       <p>
-        <span class="new">New</span> When the chosen day calls for a break, a
+        When the chosen day calls for a break, a
         <em>Break</em> note sits under the week strip, for example <em>Step away
         for 15 minutes at 12:00 on Mon 9 Nov, right after your 3-hour event</em>
         (<a href="#pillars-a-break-when-your-load-calls-for-one">more about
@@ -1299,10 +1338,13 @@
         Tap <strong>Month view</strong> for the whole month at once, each day tinted by
         how full it is. The key at the bottom explains the colours.
       </p>
-      <p class="why">
-        Useful when someone asks for a date three weeks out and you want to know what
-        that week already looks like.
-      </p>
+      <details class="more">
+        <summary>More detail</summary>
+        <p class="why">
+          Useful when someone asks for a date three weeks out and you want to know what
+          that week already looks like.
+        </p>
+      </details>
     </div>
     <figure>
       <img src="img/schedule-month.png" alt="Schedule month view with each day tinted by how full it is">
@@ -1324,30 +1366,33 @@
         is nothing to undo. Then tap <strong>See availability</strong>.
       </p>
       <p>
-        A drag stays inside the month on show. For a range that runs into the next
-        month, tap the first date, use the arrow, and tap the last.
-      </p>
-      <p>
         BAI answers in a sentence — <em>You're open</em>, <em>There is room</em>,
         <em>You're nearly full</em>, <em>You're full</em>, or
         <em>Some days are full</em> when the average looks fine but individual days
         do not — with the figures underneath it.
       </p>
-      <div class="callout">
-        <strong>It looks further ahead than this screen does.</strong> The week strip
-        holds a limited window; this reads your calendar fresh for whatever dates you
-        asked about, so a month out is answered as reliably as tomorrow.
-      </div>
-      <p>
-        <span class="new">New</span> When the dates are heavy, the answer also says
-        what break they call for, for example <em>Break: 3 overloaded days in these
-        dates. Keep Mon 9 Nov evening and Sat 14 Nov free of work</em>
-        (<a href="#pillars-a-break-when-your-load-calls-for-one">more about breaks</a>).
-      </p>
-      <p class="why">
-        This is the one to reach for when somebody asks you to commit to a date, which
-        is exactly when the diary is hardest to hold in your head.
-      </p>
+      <details class="more">
+        <summary>More detail</summary>
+        <p>
+          A drag stays inside the month on show. For a range that runs into the next
+          month, tap the first date, use the arrow, and tap the last.
+        </p>
+        <div class="callout">
+          <strong>It looks further ahead than this screen does.</strong> The week strip
+          holds a limited window; this reads your calendar fresh for whatever dates you
+          asked about, so a month out is answered as reliably as tomorrow.
+        </div>
+        <p>
+          When the dates are heavy, the answer also says
+          what break they call for, for example <em>Break: 3 overloaded days in these
+          dates. Keep Mon 9 Nov evening and Sat 14 Nov free of work</em>
+          (<a href="#pillars-a-break-when-your-load-calls-for-one">more about breaks</a>).
+        </p>
+        <p class="why">
+          This is the one to reach for when somebody asks you to commit to a date, which
+          is exactly when the diary is hardest to hold in your head.
+        </p>
+      </details>
     </div>
     <figure>
       <img src="img/schedule-availability.png" alt="The Schedule screen with the calendar button in the top-right corner highlighted">
@@ -1381,25 +1426,28 @@
         <strong>Don't count this event</strong>. For an event that repeats you can also
         choose <strong>Don't count any in this series</strong>.
       </p>
-      <ul>
-        <li>The event <strong>stays on your schedule</strong>, marked <em>Not counted</em>
-            — it is set aside, not deleted.</li>
-        <li>It is left out of your <strong>hours, the ring, overload and your
-            status</strong>, today and in the future, until you count it again.</li>
-        <li>To bring it back, tap it and choose <strong>Count this event again</strong>.</li>
-        <li>Quicker: <strong>swipe the event to the left</strong> and tap
-            <strong>Don't count</strong> (<a href="#schedule-swipe-an-event">step 6c</a>).</li>
-        <li>It <strong>reacts at once</strong>: the ring, the dashboard figures and your
-            status all follow, as if you had deleted it.</li>
-        <li>This is for <strong>today and the days ahead</strong>. Once a day has
-            passed, its events can no longer be tapped, and neither can an event
-            earlier today once it has ended.</li>
-      </ul>
-      <div class="callout">
-        BAI still tells you when a new event lands on top of one you have set aside — as
-        an overlap only, in words that say it is not counted — because the clash is
-        real even if you are not counting it.
-      </div>
+      <details class="more">
+        <summary>More detail</summary>
+        <ul>
+          <li>The event <strong>stays on your schedule</strong>, marked <em>Not counted</em>
+              — it is set aside, not deleted.</li>
+          <li>It is left out of your <strong>hours, the ring, overload and your
+              status</strong>, today and in the future, until you count it again.</li>
+          <li>To bring it back, tap it and choose <strong>Count this event again</strong>.</li>
+          <li>Quicker: <strong>swipe the event to the left</strong> and tap
+              <strong>Don't count</strong> (<a href="#schedule-swipe-an-event">step 6c</a>).</li>
+          <li>It <strong>reacts at once</strong>: the ring, the dashboard figures and your
+              status all follow, as if you had deleted it.</li>
+          <li>This is for <strong>today and the days ahead</strong>. Once a day has
+              passed, its events can no longer be tapped, and neither can an event
+              earlier today once it has ended.</li>
+        </ul>
+        <div class="callout">
+          BAI still tells you when a new event lands on top of one you have set aside — as
+          an overlap only, in words that say it is not counted — because the clash is
+          real even if you are not counting it.
+        </div>
+      </details>
     </div>
     <figure>
       <img src="img/schedule-dont-count.png" alt="The sheet that opens when you tap an event, offering Don't count this event" onerror="shotMissing(this)">
@@ -1409,28 +1457,31 @@
 
   <div class="step" id="schedule-your-own-plans-on-a-day-off">
     <div class="step-body">
-      <h3><span class="num">6a</span>Your own plans on a day off <span class="new">New</span></h3>
+      <h3><span class="num">6a</span>Your own plans on a day off</h3>
       <p>
         An event on a day you do not work (a weekend, or any day you have not ticked as
         a work day in <a href="#controls">Controls</a>) may be your own plans rather
         than work. <strong>Tap the event</strong> and choose
         <strong>One of my own plans</strong>.
       </p>
-      <ul>
-        <li>The event stays on your schedule, marked <em>Your own plan</em>.</li>
-        <li>It <strong>still fills the day</strong>: it counts in your hours and the
-            ring, and your status still follows it while it runs.</li>
-        <li>Insights no longer reads it as work: it is left out of
-            <em>events outside your hours</em> and <em>Events in your Life
-            mode</em>, and counted under <a href="#insights-your-own-plans">Your own
-            plans</a> in <em>Your personal time</em>.</li>
-        <li>You can mark it <strong>after it has happened</strong> too, for example on
-            Monday, looking back at the weekend.</li>
-        <li>Only one event at a time, and only on a day off. On a work day the choice
-            is not offered.</li>
-        <li>To undo it, tap the event and choose <strong>Not one of my own
-            plans</strong>.</li>
-      </ul>
+      <details class="more">
+        <summary>More detail</summary>
+        <ul>
+          <li>The event stays on your schedule, marked <em>Your own plan</em>.</li>
+          <li>It <strong>still fills the day</strong>: it counts in your hours and the
+              ring, and your status still follows it while it runs.</li>
+          <li>Insights no longer reads it as work: it is left out of
+              <em>events outside your hours</em> and <em>Events in your Life
+              mode</em>, and counted under <a href="#insights-your-own-plans">Your own
+              plans</a> in <em>Your personal time</em>.</li>
+          <li>You can mark it <strong>after it has happened</strong> too, for example on
+              Monday, looking back at the weekend.</li>
+          <li>Only one event at a time, and only on a day off. On a work day the choice
+              is not offered.</li>
+          <li>To undo it, tap the event and choose <strong>Not one of my own
+              plans</strong>.</li>
+        </ul>
+      </details>
     </div>
     <figure>
       <img src="img/schedule-own-plan.png" alt="The sheet that opens when you tap a Saturday event, offering One of my own plans beside Don't count this event" onerror="shotMissing(this)">
@@ -1440,7 +1491,7 @@
 
   <div class="step" id="schedule-focus-time">
     <div class="step-body">
-      <h3><span class="num">6b</span>Blocked time for focus work <span class="new">New</span></h3>
+      <h3><span class="num">6b</span>Blocked time for focus work</h3>
       <p>
         If you block time in your calendar to get your own work done, that block is
         not a sign of an overloaded day – it is time you protected.
@@ -1448,21 +1499,24 @@
         For an event that repeats, such as a block every morning, choose
         <strong>All in this series are focus time</strong> to mark them all at once.
       </p>
-      <ul>
-        <li>The event stays on your schedule, marked <em>Focus time · not
-            counted</em>.</li>
-        <li>It is <strong>not counted</strong> in your hours, the ring or overload, so a
-            day full of focus blocks does not make you Stretched.</li>
-        <li>While it runs, BAI sets your status to <strong>Heads-down</strong>, in Work
-            and in Life mode, so people can see you are not to be interrupted. If a
-            meeting is booked on top of it, the meeting is what Now and next shows.</li>
-        <li>It is counted on its own, under <a href="#insights-focus-time">Focus
-            time</a> in Insights.</li>
-        <li>You decide which events are focus time – BAI never guesses it from the
-            title.</li>
-        <li>To undo it, tap the event and choose <strong>Not focus time</strong>. You
-            can still do that after it has ended.</li>
-      </ul>
+      <details class="more">
+        <summary>More detail</summary>
+        <ul>
+          <li>The event stays on your schedule, marked <em>Focus time · not
+              counted</em>.</li>
+          <li>It is <strong>not counted</strong> in your hours, the ring or overload, so a
+              day full of focus blocks does not make you Stretched.</li>
+          <li>While it runs, BAI sets your status to <strong>Heads-down</strong>, in Work
+              and in Life mode, so people can see you are not to be interrupted. If a
+              meeting is booked on top of it, the meeting is what Now and next shows.</li>
+          <li>It is counted on its own, under <a href="#insights-focus-time">Focus
+              time</a> in Insights.</li>
+          <li>You decide which events are focus time – BAI never guesses it from the
+              title.</li>
+          <li>To undo it, tap the event and choose <strong>Not focus time</strong>. You
+              can still do that after it has ended.</li>
+        </ul>
+      </details>
     </div>
     <figure>
       <img src="img/schedule-focus-time.png" alt="The sheet that opens when you tap a repeating Focus block, offering This one is focus time and All in this series are focus time under the Don't count choices" onerror="shotMissing(this)">
@@ -1472,27 +1526,30 @@
 
   <div class="step" id="schedule-swipe-an-event">
     <div class="step-body">
-      <h3><span class="num">6c</span>Swipe an event for a quick choice <span class="new">New</span></h3>
+      <h3><span class="num">6c</span>Swipe an event for a quick choice</h3>
       <p>
         On the Schedule, <strong>swipe an event to the left</strong>. Two buttons appear
         behind it: <strong>Don't count</strong> and <strong>Focus time</strong>. Tap one
         to choose it.
       </p>
-      <ul>
-        <li>The swipe on its own <strong>changes nothing</strong>. Only tapping a button
-            does. Tap the event, or swipe it back, to close it again.</li>
-        <li>For a one-off event the choice is made at once, and a bar at the bottom of
-            the screen says so, for example <em>Not counted: Workshop</em>. Tap
-            <strong>Undo</strong> there if you did not mean it.</li>
-        <li>For an event that <strong>repeats</strong>, the usual sheet opens, so you can
-            choose this one or the whole series.</li>
-        <li>Events that have ended, or that you have already left out, do not swipe. Tap
-            them instead, as before.</li>
-        <li>Tapping an event still opens <strong>every</strong> choice, including
-            <em>One of my own plans</em> and <em>Remind me to prepare</em>.</li>
-        <li>You can swipe the events on an overload alert too
-            (<a href="#alerts-set-events-aside-from-here">Alerts, step 2</a>).</li>
-      </ul>
+      <details class="more">
+        <summary>More detail</summary>
+        <ul>
+          <li>The swipe on its own <strong>changes nothing</strong>. Only tapping a button
+              does. Tap the event, or swipe it back, to close it again.</li>
+          <li>For a one-off event the choice is made at once, and a bar at the bottom of
+              the screen says so, for example <em>Not counted: Workshop</em>. Tap
+              <strong>Undo</strong> there if you did not mean it.</li>
+          <li>For an event that <strong>repeats</strong>, the usual sheet opens, so you can
+              choose this one or the whole series.</li>
+          <li>Events that have ended, or that you have already left out, do not swipe. Tap
+              them instead, as before.</li>
+          <li>Tapping an event still opens <strong>every</strong> choice, including
+              <em>One of my own plans</em> and <em>Remind me to prepare</em>.</li>
+          <li>You can swipe the events on an overload alert too
+              (<a href="#alerts-set-events-aside-from-here">Alerts, step 2</a>).</li>
+        </ul>
+      </details>
     </div>
     <figure>
       <img src="img/schedule-swipe.png" alt="The Schedule with the Workshop event swiped to the left, showing the Don't count and Focus time buttons behind it" onerror="shotMissing(this)">
@@ -1507,17 +1564,6 @@
         When you add a long event — two and a half hours or more — the Schedule shows a
         strip: <em>1 new event in your calendar</em>. Tap it to see each one
         <strong>highlighted, not judged</strong>:
-      </p>
-      <ul>
-        <li>when it is and how long it runs;</li>
-        <li>what share of a working day that is — <em>That is half of the 8 hours BAI
-            counts as a working day</em> — and what the day comes to with it;</li>
-        <li>anything it overlaps, and a length the title names if the block differs
-            (<em>The title says 4h</em>).</li>
-      </ul>
-      <p class="why">
-        BAI does not guess what an event is or tell you how long it should take. You
-        know what you booked; this is only so nothing lands unnoticed.
       </p>
       <p>
         <span class="new">New</span> The number on the dashboard's Schedule tile counts
@@ -1548,6 +1594,20 @@
         overloaded, you get one notification, not two: <em>Today is overloaded, and so
         is this week</em>.
       </p>
+      <details class="more">
+        <summary>More detail</summary>
+        <ul>
+          <li>when it is and how long it runs;</li>
+          <li>what share of a working day that is — <em>That is half of the 8 hours BAI
+              counts as a working day</em> — and what the day comes to with it;</li>
+          <li>anything it overlaps, and a length the title names if the block differs
+              (<em>The title says 4h</em>).</li>
+        </ul>
+        <p class="why">
+          BAI does not guess what an event is or tell you how long it should take. You
+          know what you booked; this is only so nothing lands unnoticed.
+        </p>
+      </details>
     </div>
     <figure>
       <img src="img/new-in-calendar.png" alt="The New in your calendar page, highlighting a four-hour flight" onerror="shotMissing(this)">
@@ -1564,28 +1624,31 @@
         <strong>Remind me to prepare</strong>. Tick any of <em>1 to 5 work days
         before</em>; each line shows exactly when it will come.
       </p>
-      <ul>
-        <li>It comes at the <strong>event's own time</strong> on that work day, kept
-            between 9:00 and 20:00 — <em>Coming up Thursday 14:00: 'Board
-            presentation' — don't forget to prepare.</em></li>
-        <li>Work days are yours, from Controls: one work day before a Monday event is
-            the Friday.</li>
-        <li>Up to <strong>five reminders a week</strong>, for events up to two months
-            ahead.</li>
-        <li>For something that repeats, like a weekly lecture, choose
-            <strong>Remind me before every one</strong> and pick one of the five. It
-            follows the series until it ends; a cancelled one gets no reminder.
-            This is for events that repeat once a week or less. One-off reminders
-            come first: in a week that already has five, the series one is
-            skipped, and the sheet tells you how many.</li>
-        <li>The card shows <em>🔔 Prepare (2)</em>. Tap the event again to change or
-            remove them. If the event moves, the reminders move with it; if it is
-            deleted, they go.</li>
-      </ul>
-      <p class="why">
-        If BAI is open when a reminder is due, it tells you in the app instead of on
-        the lock screen.
-      </p>
+      <details class="more">
+        <summary>More detail</summary>
+        <ul>
+          <li>It comes at the <strong>event's own time</strong> on that work day, kept
+              between 9:00 and 20:00 — <em>Coming up Thursday 14:00: 'Board
+              presentation' — don't forget to prepare.</em></li>
+          <li>Work days are yours, from Controls: one work day before a Monday event is
+              the Friday.</li>
+          <li>Up to <strong>five reminders a week</strong>, for events up to two months
+              ahead.</li>
+          <li>For something that repeats, like a weekly lecture, choose
+              <strong>Remind me before every one</strong> and pick one of the five. It
+              follows the series until it ends; a cancelled one gets no reminder.
+              This is for events that repeat once a week or less. One-off reminders
+              come first: in a week that already has five, the series one is
+              skipped, and the sheet tells you how many.</li>
+          <li>The card shows <em>🔔 Prepare (2)</em>. Tap the event again to change or
+              remove them. If the event moves, the reminders move with it; if it is
+              deleted, they go.</li>
+        </ul>
+        <p class="why">
+          If BAI is open when a reminder is due, it tells you in the app instead of on
+          the lock screen.
+        </p>
+      </details>
     </div>
     <figure>
       <img src="img/prep-reminder.png" alt="The Remind me to prepare sheet with work days to tick" onerror="shotMissing(this)">
@@ -1707,10 +1770,13 @@
             takes effect the next time you are in Work mode. In Work mode it takes
             effect at once.</li>
       </ul>
-      <p class="why">
-        Only you can set it — on the Status page. Your mood never sets it, and neither
-        does an event in your calendar.
-      </p>
+      <details class="more">
+        <summary>More detail</summary>
+        <p class="why">
+          Only you can set it — on the Status page. Your mood never sets it, and neither
+          does an event in your calendar.
+        </p>
+      </details>
     </div>
     <figure>
       <img src="img/status-until-when.png" alt="The Partly available page with the Working at slider and a month calendar with a date picked" onerror="shotMissing(this)">
@@ -1726,30 +1792,33 @@
         and <strong>Unavailable</strong> are different: no meeting or calendar event
         changes them.
       </p>
-      <ul>
-        <li><strong>Unavailable</strong> stays until <em>you</em> change it, through
-            midnight and beyond.</li>
-        <li><strong>Stretched</strong> is raised by the first event of a day that is
-            booked past what it holds, in either mode.</li>
-        <li>In <strong>Work</strong> mode it stays for the rest of the day, and switching
-            into Work keeps it. A meeting starting, ending or being added does not move
-            it.</li>
-        <li>In <strong>Life</strong> mode it is only there while an event runs: each
-            event on that day raises it, and you are back to your own status when it
-            ends. Switching into Life during an event keeps it until the event ends.</li>
-        <li>Move off Stretched yourself on a Work day and BAI stops raising it that day:
-            meetings take you to Heads-down and then back to the status you set.</li>
-        <li>Change your mind about the load — <strong>set events aside</strong> with
-            <em>Don't count</em>, mark them as <a href="#schedule-focus-time">focus
-            time</a>, or delete or shorten them — and if the day is no longer
-            overloaded, the Stretched BAI raised <strong>comes down by itself</strong>
-            to what fits.</li>
-        <li>A Stretched <strong>you chose</strong> — on the Status page or through your
-            mood — stays until you change it, whatever your calendar does.</li>
-        <li>At <strong>midnight</strong>, Stretched resets only if you are in Life mode.
-            In Work mode it is held, and checked again the next midnight, so a late shift
-            is not cut off at twelve.</li>
-      </ul>
+      <details class="more">
+        <summary>More detail</summary>
+        <ul>
+          <li><strong>Unavailable</strong> stays until <em>you</em> change it, through
+              midnight and beyond.</li>
+          <li><strong>Stretched</strong> is raised by the first event of a day that is
+              booked past what it holds, in either mode.</li>
+          <li>In <strong>Work</strong> mode it stays for the rest of the day, and switching
+              into Work keeps it. A meeting starting, ending or being added does not move
+              it.</li>
+          <li>In <strong>Life</strong> mode it is only there while an event runs: each
+              event on that day raises it, and you are back to your own status when it
+              ends. Switching into Life during an event keeps it until the event ends.</li>
+          <li>Move off Stretched yourself on a Work day and BAI stops raising it that day:
+              meetings take you to Heads-down and then back to the status you set.</li>
+          <li>Change your mind about the load — <strong>set events aside</strong> with
+              <em>Don't count</em>, mark them as <a href="#schedule-focus-time">focus
+              time</a>, or delete or shorten them — and if the day is no longer
+              overloaded, the Stretched BAI raised <strong>comes down by itself</strong>
+              to what fits.</li>
+          <li>A Stretched <strong>you chose</strong> — on the Status page or through your
+              mood — stays until you change it, whatever your calendar does.</li>
+          <li>At <strong>midnight</strong>, Stretched resets only if you are in Life mode.
+              In Work mode it is held, and checked again the next midnight, so a late shift
+              is not cut off at twelve.</li>
+        </ul>
+      </details>
     </div>
     <figure>
       <img src="img/status-stretched.png" alt="The dashboard with the arc on Stretched" onerror="shotMissing(this)">
@@ -1785,21 +1854,24 @@
         the banner on the Schedule, to open the <strong>capacity page</strong>. You are told once per day: if the 7:00 alert has spoken, BAI does
         not send <em>Now Stretched</em> for the same day as well.
       </p>
-      <ul>
-        <li>The <strong>ring</strong> shows how full the day is.</li>
-        <li><strong>What's driving it</strong> lists the events, biggest first, each
-            with a <strong>Don't count ›</strong> link (step 2). For
-            a week, a month or days you picked, it shows a box per day first, then
-            the events; tap a box to see only that day.</li>
-        <li>On a day you can still change, <strong>Ways to ease it</strong> suggests
-            moving or shortening the heaviest block.</li>
-        <li>On a <strong>Partly available</strong> day, the page measures against the
-            hours you agreed — <em>a day your arrangement sets at 4h (50%)</em> — and
-            asks you to check it stays in line with what you agreed.</li>
-        <li>If your status is not already holding the line, <strong>Set my status to
-            Heads-down</strong> is one tap; otherwise it says why nothing is needed and
-            offers <strong>Got it</strong>.</li>
-      </ul>
+      <details class="more">
+        <summary>More detail</summary>
+        <ul>
+          <li>The <strong>ring</strong> shows how full the day is.</li>
+          <li><strong>What's driving it</strong> lists the events, biggest first, each
+              with a <strong>Don't count ›</strong> link (step 2). For
+              a week, a month or days you picked, it shows a box per day first, then
+              the events; tap a box to see only that day.</li>
+          <li>On a day you can still change, <strong>Ways to ease it</strong> suggests
+              moving or shortening the heaviest block.</li>
+          <li>On a <strong>Partly available</strong> day, the page measures against the
+              hours you agreed — <em>a day your arrangement sets at 4h (50%)</em> — and
+              asks you to check it stays in line with what you agreed.</li>
+          <li>If your status is not already holding the line, <strong>Set my status to
+              Heads-down</strong> is one tap; otherwise it says why nothing is needed and
+              offers <strong>Got it</strong>.</li>
+        </ul>
+      </details>
     </div>
     <figure>
       <img src="img/alert-page.png" alt="The capacity alert page showing an overloaded day, its ring, and the events driving it, each with a Don't count link" onerror="shotMissing(this)">
@@ -1814,25 +1886,28 @@
         Tap <strong>Don't count ›</strong> under an event to stop counting it. The ring
         moves the moment you do, and a bar at the bottom offers <strong>Undo</strong>.
       </p>
-      <ul>
-        <li>For an event that repeats, the usual sheet opens first, so you can choose
-            this one or the whole series.</li>
-        <li><strong>Tap the event</strong> itself for every choice, as on the Schedule,
-            or <strong>swipe it to the left</strong> for <em>Don't count</em> and
-            <em>Focus time</em> (<a href="#schedule-swipe-an-event">Schedule,
-            step 6c</a>).</li>
-        <li>Set enough aside and the page changes to <em>Today is now Filling up</em>
-            (or whichever it has become), with a single <strong>Done</strong> button.</li>
-        <li>Your status follows the day: a Stretched BAI raised comes down by itself.
-            One you chose yourself stays.</li>
-        <li>Anything you set aside stays in the list, marked, with <em>Count again</em> on
-            it.</li>
-      </ul>
-      <p>
-        Looking at a day that has already passed? The page reads <em>Wednesday was
-        overloaded</em>, calls the list <em>What drove it</em>, and offers no advice.
-        Its events can no longer be tapped.
-      </p>
+      <details class="more">
+        <summary>More detail</summary>
+        <ul>
+          <li>For an event that repeats, the usual sheet opens first, so you can choose
+              this one or the whole series.</li>
+          <li><strong>Tap the event</strong> itself for every choice, as on the Schedule,
+              or <strong>swipe it to the left</strong> for <em>Don't count</em> and
+              <em>Focus time</em> (<a href="#schedule-swipe-an-event">Schedule,
+              step 6c</a>).</li>
+          <li>Set enough aside and the page changes to <em>Today is now Filling up</em>
+              (or whichever it has become), with a single <strong>Done</strong> button.</li>
+          <li>Your status follows the day: a Stretched BAI raised comes down by itself.
+              One you chose yourself stays.</li>
+          <li>Anything you set aside stays in the list, marked, with <em>Count again</em> on
+              it.</li>
+        </ul>
+        <p>
+          Looking at a day that has already passed? The page reads <em>Wednesday was
+          overloaded</em>, calls the list <em>What drove it</em>, and offers no advice.
+          Its events can no longer be tapped.
+        </p>
+      </details>
     </div>
     <figure>
       <img src="img/alert-eased.png" alt="The capacity page after an event was set aside: the headline reads Today is now Filling up, the event is marked Count again, and a Done button is shown" onerror="shotMissing(this)">
@@ -1843,47 +1918,60 @@
   <div class="step" id="alerts-mode-switches-and-reminders">
     <div class="step-body">
       <h3><span class="num">3</span>Mode switches and reminders</h3>
-      <ul>
-        <li><strong>Work hours starting or ending</strong> — with Fixed or Custom hours,
-            BAI tells you <strong>30 minutes before</strong> each start and end (15 with
-            Custom hours), with
-            buttons to move it later for that day, or to start or finish now
-            (<a href="#pillars-starting-late-or-staying-on">Daily use, step 8</a>). The
-            switch itself then happens on time, with a banner if BAI is open. On Android,
-            allow <em>Alarms &amp; reminders</em> when BAI asks (once) so these arrive on
-            the minute even with the screen off.</li>
-        <li><strong>Arriving at a pinned place</strong> — a note that BAI has moved you.</li>
-        <li><span class="new">New</span> <strong>Into Life mode</strong> — whenever BAI
-            moves you to Life, and in the heads-up before work ends, it adds: <em>be
-            mindful of work in this mode – if you do some, log it with the yellow line on
-            the dashboard</em> (<a href="#pillars">Daily use, step 6</a>).</li>
-        <li><strong>By Focus</strong> — said in the app when you open BAI, since iPhone
-            cannot tell BAI while it is closed.</li>
-        <li><strong>Reminders</strong> — no places pinned yet, By Focus not set up, or
-            still in Work mode after two days. Usually a setting that needs a look.</li>
-        <li><strong>Still in Life mode</strong> — after five work days in Life with the
-            schedule on (weekends not counted), then every five work days. On holiday?
-            Switch the schedule off and tell BAI when you are back
-            (<a href="#controls-going-on-holiday">Controls, step 1a</a>).</li>
-        <li><strong>Welcome back</strong> — 08:00 on the day you said you are back from
-            time off: your schedule is on again.</li>
-        <li><strong>Your week in BAI</strong> — 16:00 on your last work day of the week
-            (<a href="#pillars-your-week-at-the-end-of-it">Daily use, step 9</a>).</li>
-        <li><strong>How available are you?</strong> — after five work days without a mood
-            check-in (two if your calendar is off or none is connected). Tap it to
-            check in.</li>
-        <li><strong>Coming up … don't forget to prepare</strong> — the reminders you set
-            on an event (<a href="#schedule">Schedule</a>).</li>
-        <li><strong>Work outside your hours</strong> — in the app only, never on the
-            lock screen: a note when the time you set is up, and the next-day
-            question <em>Did you work outside your hours yesterday?</em> (or
-            <em>over the weekend?</em>) with an <strong>Answer</strong> button
-            (<a href="#pillars">Daily use, step 6</a>).</li>
-        <li><strong>How did yesterday go?</strong> — in the app only, the morning after
-            a work day (<a href="#mood-how-did-yesterday-go">Mood</a>). When the
-            question about work outside your hours is due too, both come in one
-            banner.</li>
-      </ul>
+      <p>
+        Besides the overload alert, BAI tells you when it switches your mode, when a
+        reminder you asked for is due, and when a setting needs a look. Each comes on
+        the lock screen while BAI is closed, and as a banner while it is open.
+      </p>
+      <details class="more">
+        <summary>Every notice BAI sends</summary>
+        <ul>
+          <li><strong>Work hours starting or ending</strong> — with Fixed or Custom hours,
+              BAI tells you <strong>30 minutes before</strong> each start and end (15 with
+              Custom hours), with
+              buttons to move it later for that day, or to start or finish now
+              (<a href="#pillars-starting-late-or-staying-on">Daily use, step 8</a>). The
+              switch itself then happens on time, with a banner if BAI is open.
+              <span class="new">New</span> With Fixed hours, the end of work brings one more notice,
+              <em>Switched to Life mode</em>, with the same buttons. On Android,
+              allow <em>Alarms &amp; reminders</em> when BAI asks (once) so these arrive on
+              the minute even with the screen off.</li>
+          <li><span class="new">New</span> <strong>A day ahead is now overloaded</strong> and
+              <strong>A heavy week ahead</strong> — when your calendar fills a coming
+              day or week (<a href="#schedule-new-in-your-calendar">Schedule, step 7</a>).</li>
+          <li><strong>Arriving at a pinned place</strong> — a note that BAI has moved you.</li>
+          <li><strong>Into Life mode</strong> — whenever BAI
+              moves you to Life, and in the heads-up before work ends, it adds: <em>be
+              mindful of work in this mode – if you do some, log it with the yellow line on
+              the dashboard</em> (<a href="#pillars">Daily use, step 6</a>).</li>
+          <li><strong>By Focus</strong> — said in the app when you open BAI, since iPhone
+              cannot tell BAI while it is closed.</li>
+          <li><strong>Reminders</strong> — no places pinned yet, By Focus not set up, or
+              still in Work mode after two days. Usually a setting that needs a look.</li>
+          <li><strong>Still in Life mode</strong> — after five work days in Life with the
+              schedule on (weekends not counted), then every five work days. On holiday?
+              Switch the schedule off and tell BAI when you are back
+              (<a href="#controls-going-on-holiday">Controls, step 1a</a>).</li>
+          <li><strong>Welcome back</strong> — 08:00 on the day you said you are back from
+              time off: your schedule is on again.</li>
+          <li><strong>Your week in BAI</strong> — 16:00 on your last work day of the week
+              (<a href="#pillars-your-week-at-the-end-of-it">Daily use, step 9</a>).</li>
+          <li><strong>How available are you?</strong> — after five work days without a mood
+              check-in (two if your calendar is off or none is connected). Tap it to
+              check in.</li>
+          <li><strong>Coming up … don't forget to prepare</strong> — the reminders you set
+              on an event (<a href="#schedule">Schedule</a>).</li>
+          <li><strong>Work outside your hours</strong> — in the app only, never on the
+              lock screen: a note when the time you set is up, and the next-day
+              question <em>Did you work outside your hours yesterday?</em> (or
+              <em>over the weekend?</em>) with an <strong>Answer</strong> button
+              (<a href="#pillars">Daily use, step 6</a>).</li>
+          <li><strong>How did yesterday go?</strong> — in the app only, the morning after
+              a work day (<a href="#mood-how-did-yesterday-go">Mood</a>). When the
+              question about work outside your hours is due too, both come in one
+              banner.</li>
+        </ul>
+      </details>
     </div>
     <figure>
       <img src="img/alert-banner.png" alt="An in-app banner telling the participant BAI switched them to Work mode" onerror="shotMissing(this)">
@@ -1913,25 +2001,27 @@
         The line under the scale describes whichever one you have picked, so you can
         check it means what you think.
       </p>
-      <p>
-        Gone quiet? After <strong>five work days</strong> without a check-in — two if
-        your calendar is off or none is connected — BAI reminds you once on the lock
-        screen, then in the app once a day until you check in (twice a day with the
-        calendar off or none connected). It never asks on a non-working day, or while
-        your schedule is off.
-      </p>
-
       <h3 id="mood-add-a-word-of-your-own" style="margin-top:22px"><span class="num">2</span>Add a word of your own</h3>
       <p>
         If none of the ten fits, tap <strong>Add your own</strong> at the foot of the
         scale. Name it, write one short line describing it, and place it on the scale —
         1 is your most available, 10 your least. It joins the list and stays there.
       </p>
-      <div class="callout">
-        BAI may offer to match your status to how you feel. Accepting is optional; the
-        check-in is recorded either way. (Partly available is never offered — it is an
-        arrangement, not a mood.)
-      </div>
+      <details class="more">
+        <summary>More detail</summary>
+        <p>
+          Gone quiet? After <strong>five work days</strong> without a check-in — two if
+          your calendar is off or none is connected — BAI reminds you once on the lock
+          screen, then in the app once a day until you check in (twice a day with the
+          calendar off or none connected). It never asks on a non-working day, or while
+          your schedule is off.
+        </p>
+        <div class="callout">
+          BAI may offer to match your status to how you feel. Accepting is optional; the
+          check-in is recorded either way. (Partly available is never offered — it is an
+          arrangement, not a mood.)
+        </div>
+      </details>
     </div>
     <figure>
       <img src="img/mood-scale.png" alt="The mood sheet with the scale running from Energized down through Open, Engaged, Preoccupied, Absorbed and Reserved, and an Add your own button beneath">
@@ -1949,10 +2039,13 @@
         <strong>Keep my status</strong> leaves it as it is. Either way, the mood itself is
         recorded.
       </p>
-      <p class="why">
-        Accept it and tap the arc on the dashboard: the negotiation advice you get now
-        speaks to how you actually feel — see <a href="#pillars">Daily use, step 2</a>.
-      </p>
+      <details class="more">
+        <summary>More detail</summary>
+        <p class="why">
+          Accept it and tap the arc on the dashboard: the negotiation advice you get now
+          speaks to how you actually feel — see <a href="#pillars">Daily use, step 2</a>.
+        </p>
+      </details>
     </div>
     <figure>
       <img src="img/mood-status-match.png" alt="BAI offering to set status to Stretched after a Stressed mood check-in" onerror="shotMissing(this)">
@@ -1962,7 +2055,7 @@
 
   <div class="step" id="mood-how-did-yesterday-go">
     <div class="step-body">
-      <h3><span class="num">4</span>How did yesterday go? <span class="new">New</span></h3>
+      <h3><span class="num">4</span>How did yesterday go?</h3>
       <p>
         The morning after a work day, BAI may ask <strong>How did yesterday go?</strong>
         It is a look back at how the day felt to get through, whatever was on your
@@ -1970,17 +2063,20 @@
         <em>Went well</em>, <em>Mixed</em>, <em>Hard going</em> or <em>Very hard
         going</em>, then <strong>Save</strong>.
       </p>
-      <ul>
-        <li>It is <strong>optional</strong>, and only ever in the app, never on the lock
-            screen. Your answer is saved and changes nothing else.</li>
-        <li>It asks at most once a day, only about yesterday, and only when yesterday was
-            a work day. With your schedule off, it does not ask.</li>
-        <li>Let it pass three times in a row and it rests for a week. Answering any
-            day keeps it coming.</li>
-        <li>When BAI also wants to know about work outside your hours yesterday, both
-            questions come in one banner and one sheet. If you already set that time
-            with the yellow line, you only get this one.</li>
-      </ul>
+      <details class="more">
+        <summary>More detail</summary>
+        <ul>
+          <li>It is <strong>optional</strong>, and only ever in the app, never on the lock
+              screen. Your answer is saved and changes nothing else.</li>
+          <li>It asks at most once a day, only about yesterday, and only when yesterday was
+              a work day. With your schedule off, it does not ask.</li>
+          <li>Let it pass three times in a row and it rests for a week. Answering any
+              day keeps it coming.</li>
+          <li>When BAI also wants to know about work outside your hours yesterday, both
+              questions come in one banner and one sheet. If you already set that time
+              with the yellow line, you only get this one.</li>
+        </ul>
+      </details>
     </div>
     <figure>
       <img src="img/day-rating-banner.png" alt="The dashboard with a banner reading How did yesterday go? Optional. How the day felt to get through., and an Answer button" onerror="shotMissing(this)">
@@ -1999,7 +2095,7 @@
     it says anything; until then it tells you so rather than guessing.
   </p>
   <p>
-    <strong>Tap for the details.</strong> <span class="new">New</span> Most of the page
+    <strong>Tap for the details.</strong> Most of the page
     opens up when tapped, to show the days, hours and events behind a figure. Each
     panel says what to tap. The <strong>?</strong> beside a title still explains how
     that panel works.
@@ -2014,27 +2110,30 @@
         week goes on, or work outside your hours adding up.
       </p>
       <p>
-        Once there have been three overloaded days in four weeks, it also says what
-        happened on them — whether you left <em>Stretched</em> as BAI set it or changed
-        it, by hand or after a check-in — and whether those days felt heavier than the
-        rest.
-      </p>
-      <p>
         A card with a <em>›</em> takes you to the panel behind it.
       </p>
-      <p>
-        <span class="new">New</span> <strong>Nothing is said twice.</strong> When a card
-        says what part of a panel below already shows, that part steps aside while the
-        card is there. A card about less room as the week goes on, for example, hides
-        the trend line under <em>How you've felt</em>, and a card about work outside
-        your hours hides that part of <em>Your personal time</em>. The rest of the panel
-        stays. Where the card's figure is the whole panel, such as Work mode past your
-        schedule, the whole panel steps aside. When the card goes, the part comes back.
-      </p>
-      <p class="why">
-        These are observations, not instructions. They are there to be recognised or
-        dismissed.
-      </p>
+      <details class="more">
+        <summary>More detail</summary>
+        <p>
+          Once there have been three overloaded days in four weeks, it also says what
+          happened on them — whether you left <em>Stretched</em> as BAI set it or changed
+          it, by hand or after a check-in — and whether those days felt heavier than the
+          rest.
+        </p>
+        <p>
+          <strong>Nothing is said twice.</strong> When a card
+          says what part of a panel below already shows, that part steps aside while the
+          card is there. A card about less room as the week goes on, for example, hides
+          the trend line under <em>How you've felt</em>, and a card about work outside
+          your hours hides that part of <em>Your personal time</em>. The rest of the panel
+          stays. Where the card's figure is the whole panel, such as Work mode past your
+          schedule, the whole panel steps aside. When the card goes, the part comes back.
+        </p>
+        <p class="why">
+          These are observations, not instructions. They are there to be recognised or
+          dismissed.
+        </p>
+      </details>
     </div>
     <figure>
       <img src="img/insights-standout.png" alt="What stands out in Insights, with two observations: Mostly guarded, 63% of the time you or your calendar set a status this week was Heads-down or heavier; and 4.5h of work outside hours, on 3 days">
@@ -2054,11 +2153,14 @@
         <strong>Tap a day</strong> to see its status, mood, booked hours and time in Work
         mode.
       </p>
-      <p>
-        <span class="new">New</span> Days you took off – the schedule turned off for a holiday – show an umbrella and are
-        left out of every figure on the page. If you worked on one, it is counted on its own,
-        as <strong>Work during time off</strong> under <em>Your personal time</em>.
-      </p>
+      <details class="more">
+        <summary>More detail</summary>
+        <p>
+          Days you took off – the schedule turned off for a holiday – show an umbrella and are
+          left out of every figure on the page. If you worked on one, it is counted on its own,
+          as <strong>Work during time off</strong> under <em>Your personal time</em>.
+        </p>
+      </details>
     </div>
     <figure>
       <img src="img/insights-week.png" alt="Insights showing a bar per day with mood dots plotted across the week">
@@ -2106,21 +2208,24 @@
         to compare against, so Insights leaves it out.
       </p>
       <p>
-        If you change your schedule, the count starts again from that moment. Days you
-        worked before the change are not measured against the new hours.
-      </p>
-      <p>
-        Time you chose to stay on from the 15-minute heads-up still counts as outside
-        your hours, and BAI says how much of it you chose.
-      </p>
-      <p>
         <strong>Tap Inside your hours or Outside your hours</strong> to see the days
         behind it.
       </p>
-      <p class="why">
-        This is the boundary, measured. Hours outside your own window are the number to
-        watch.
-      </p>
+      <details class="more">
+        <summary>More detail</summary>
+        <p>
+          If you change your schedule, the count starts again from that moment. Days you
+          worked before the change are not measured against the new hours.
+        </p>
+        <p>
+          Time you chose to stay on from the heads-up before work ends still counts as outside
+          your hours, and BAI says how much of it you chose.
+        </p>
+        <p class="why">
+          This is the boundary, measured. Hours outside your own window are the number to
+          watch.
+        </p>
+      </details>
     </div>
     <figure>
       <img src="img/insights-hours.png" alt="Work hours in Insights: 41.5 hours in Work over 7 days, 40 hours inside your hours and 1.5 hours outside">
@@ -2145,34 +2250,37 @@
 
   <div class="step" id="insights-your-personal-time">
     <div class="step-body">
-      <h3><span class="num">5a</span>Your personal time <span class="new">New</span></h3>
+      <h3><span class="num">5a</span>Your personal time</h3>
       <p>
         What happened while you were in Life mode, over the last 7 days, in one panel
         with up to four parts. Each part has its own <strong>?</strong>, and you can
         tap it to see the days behind it. None of the time is counted in two parts.
       </p>
-      <ul>
-        <li><strong>Events in your Life mode</strong>: calendar events that ran while
-            you were in Life mode, and time you set yourself as Busy or heavier there.
-            It shows how many days, and how many hours.</li>
-        <li id="insights-work-outside-hours"><strong>Work outside hours</strong>: work
-            you did in Life mode that was not on your calendar – the time you set with
-            the yellow line on the dashboard, and what you answered when BAI asked the
-            next day. It is not part of your work hours. It appears once you have
-            recorded some; tap it to see each day, and whether you set the time as you
-            worked or reported it the next day.</li>
-        <li id="insights-work-during-time-off"><span class="new">New</span>
-            <strong>Work during time off</strong>: work you recorded with the yellow line
-            on days you <a href="#controls-going-on-holiday">took off</a>. Those days are
-            left out of everything else on the page, so this work is counted here on its
-            own. It appears only once there is some; tap it to see the days.</li>
-        <li id="insights-your-own-plans"><strong>Your own plans</strong>: events on
-            your days off that you marked as
-            <a href="#schedule-your-own-plans-on-a-day-off">one of your own plans</a>.
-            These hours are your time, so they are not counted under <em>Events in your
-            Life mode</em> or in <em>events outside your hours</em>. It appears only
-            once you have marked some; tap it to see the events.</li>
-      </ul>
+      <details class="more">
+        <summary>More detail</summary>
+        <ul>
+          <li><strong>Events in your Life mode</strong>: calendar events that ran while
+              you were in Life mode, and time you set yourself as Busy or heavier there.
+              It shows how many days, and how many hours.</li>
+          <li id="insights-work-outside-hours"><strong>Work outside hours</strong>: work
+              you did in Life mode that was not on your calendar – the time you set with
+              the yellow line on the dashboard, and what you answered when BAI asked the
+              next day. It is not part of your work hours. It appears once you have
+              recorded some; tap it to see each day, and whether you set the time as you
+              worked or reported it the next day.</li>
+          <li id="insights-work-during-time-off">
+              <strong>Work during time off</strong>: work you recorded with the yellow line
+              on days you <a href="#controls-going-on-holiday">took off</a>. Those days are
+              left out of everything else on the page, so this work is counted here on its
+              own. It appears only once there is some; tap it to see the days.</li>
+          <li id="insights-your-own-plans"><strong>Your own plans</strong>: events on
+              your days off that you marked as
+              <a href="#schedule-your-own-plans-on-a-day-off">one of your own plans</a>.
+              These hours are your time, so they are not counted under <em>Events in your
+              Life mode</em> or in <em>events outside your hours</em>. It appears only
+              once you have marked some; tap it to see the events.</li>
+        </ul>
+      </details>
     </div>
     <figure>
       <img src="img/insights-personal-time.png" alt="The Your personal time panel in Insights, with three parts: Events in your Life mode, Work outside hours, and Your own plans, each with its hours and days" onerror="shotMissing(this)">
@@ -2182,7 +2290,7 @@
 
   <div class="step" id="insights-focus-time">
     <div class="step-body">
-      <h3><span class="num">5b</span>Focus time <span class="new">New</span></h3>
+      <h3><span class="num">5b</span>Focus time</h3>
       <p>
         How much time you blocked for focus work over the last 7 days, and on how
         many days – the events you marked as
@@ -2190,10 +2298,13 @@
         already happened is counted. <strong>Tap it</strong> to see the events, day by
         day.
       </p>
-      <p>
-        The panel appears only once you have marked some focus time. Because focus time
-        is not counted in your booked hours, this is where you see it.
-      </p>
+      <details class="more">
+        <summary>More detail</summary>
+        <p>
+          The panel appears only once you have marked some focus time. Because focus time
+          is not counted in your booked hours, this is where you see it.
+        </p>
+      </details>
     </div>
     <figure>
       <img src="img/insights-focus-time.png" alt="The Focus time panel in Insights, showing hours of focus time and the number of days with focus time" onerror="shotMissing(this)">
@@ -2226,21 +2337,24 @@
         <strong>Your arrangement</strong>: the hours you booked against the hours you
         agreed, with a bar that turns orange past them.
       </p>
-      <ul>
-        <li><em>You booked 5.1h a day on average against an agreed 4h</em>, and how many
-            days went past it (the last two weeks, for a longer arrangement).</li>
-        <li>How much of your time your status sat at Partly available, and what lifted
-            it.</li>
-        <li>Whether your check-ins have been lighter or heavier than in the two weeks
-            before it began.</li>
-      </ul>
-      <p>
-        <strong>Tap the panel</strong> to see each working day against the hours agreed
-        for it, with days over them in orange.
-      </p>
-      <p class="why">
-        It shows in Work and Life while the arrangement runs, and goes when it ends.
-      </p>
+      <details class="more">
+        <summary>More detail</summary>
+        <ul>
+          <li><em>You booked 5.1h a day on average against an agreed 4h</em>, and how many
+              days went past it (the last two weeks, for a longer arrangement).</li>
+          <li>How much of your time your status sat at Partly available, and what lifted
+              it.</li>
+          <li>Whether your check-ins have been lighter or heavier than in the two weeks
+              before it began.</li>
+        </ul>
+        <p>
+          <strong>Tap the panel</strong> to see each working day against the hours agreed
+          for it, with days over them in orange.
+        </p>
+        <p class="why">
+          It shows in Work and Life while the arrangement runs, and goes when it ends.
+        </p>
+      </details>
     </div>
     <figure>
       <img src="img/insights-arrangement.png" alt="The Your arrangement panel in Insights" onerror="shotMissing(this)">
@@ -2268,13 +2382,6 @@
         <li>Find <strong>BAI</strong>, choose a size — small or medium — and tap
             <strong>Add Widget</strong>. Tap <strong>Done</strong>.</li>
       </ol>
-      <p class="why">
-        Touching and holding the BAI icon itself also offers the widget, but on
-        iPhone that <em>turns the icon into the widget</em> — the icon goes from the
-        home screen. BAI is not deleted: it is still in the App Library (swipe left
-        past your last home screen), and tapping the widget opens it. Use the steps
-        above to keep both.
-      </p>
       <p><strong>Lock screen</strong> — a small ring, like the battery one:</p>
       <ol>
         <li>Touch and hold the lock screen, then tap <strong>Customize</strong> and
@@ -2284,10 +2391,20 @@
             today is booked as a ring and a percentage; the <strong>wide</strong> one
             says the day in words and the hours booked. Tap <strong>Done</strong>.</li>
       </ol>
-      <p class="why">
-        The lock screen draws widgets in one colour to match your wallpaper, so the
-        ring does not turn amber or red — the percentage says it.
-      </p>
+      <details class="more">
+        <summary>More detail</summary>
+        <p class="why">
+          Touching and holding the BAI icon itself also offers the widget, but on
+          iPhone that <em>turns the icon into the widget</em> — the icon goes from the
+          home screen. BAI is not deleted: it is still in the App Library (swipe left
+          past your last home screen), and tapping the widget opens it. Use the steps
+          above to keep both.
+        </p>
+        <p class="why">
+          The lock screen draws widgets in one colour to match your wallpaper, so the
+          ring does not turn amber or red — the percentage says it.
+        </p>
+      </details>
     </div>
     <figure>
       <img src="img/widget-iphone.png" alt="The small BAI widget on an iPhone home screen: Today, Overloaded, 10.3h booked, 7.0h left, as of 14:31" onerror="shotMissing(this)">
@@ -2323,7 +2440,7 @@
 
   <div class="step" id="widget-what-it-shows">
     <div class="step-body">
-      <h3><span class="num">3</span>What it shows, and where a tap goes <span class="new">New</span></h3>
+      <h3><span class="num">3</span>What it shows, and where a tap goes</h3>
       <p>On an iPhone, the small and medium widgets follow your day:</p>
       <ul>
         <li>Before an event, the next start time: <em>Next 14:00</em>.</li>
@@ -2461,6 +2578,7 @@
       // something inside it needs it open.
       var sec=el.closest('section');
       if(sec && sec!==el && sec.classList.contains('folded')){sec.classList.remove('folded'); sec._label();}
+      var more=el.closest('details.more'); if(more) more.open=true;
     }
 
     // Search.
@@ -2481,6 +2599,7 @@
         root.classList.remove('searching'); status.textContent='';
         blocks.forEach(function(el){el.classList.remove('miss');});
         sections.forEach(function(sec){sec.classList.remove('none');});
+        unfold(false);
         return;
       }
       var hits=0;
@@ -2488,6 +2607,7 @@
         var hit=words.every(function(w){return el._text.indexOf(w)>=0;});
         el.classList.toggle('miss',!hit); if(hit) hits++;
       });
+      unfold(true);
       sections.forEach(function(sec){
         var any=[].slice.call(sec.children).some(function(el){return el._text && !el.classList.contains('miss');});
         sec.classList.toggle('none',!any);
@@ -2495,6 +2615,15 @@
       root.classList.add('searching');
       status.textContent=hits===0 ? 'Nothing matches “'+q.trim()+'”. Try a different word.'
         : hits===1 ? '1 part of the guide matches.' : hits+' parts of the guide match.';
+    }
+    // A hit can sit in folded detail: open it while searching, and fold again
+    // only what the search opened.
+    function unfold(on){
+      [].slice.call(doc.querySelectorAll('details.more')).forEach(function(d){
+        var hit=on && !d.closest('.miss');
+        if(hit && !d.open){d.open=true; d._bySearch=true;}
+        else if(!hit && d._bySearch){d.open=false; d._bySearch=false;}
+      });
     }
     function clearSearch(){ if(input.value){input.value=''; search('');} }
     input.addEventListener('input',function(){search(input.value); if(input.value) window.scrollTo(0,0);});
