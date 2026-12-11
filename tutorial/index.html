@@ -199,7 +199,7 @@
 <header>
   <h1>Using BAI</h1>
   <!-- Change this date whenever the guide is edited. -->
-  <p class="updated">Last updated: 8 December 2026</p>
+  <p class="updated">Last updated: 11 December 2026</p>
   <p class="lede">
     BAI helps you understand your workload and become more aware of your work-life boundaries. 
     It can support you in communicating and negotiating these boundaries with others, 
@@ -460,7 +460,8 @@
         <li>While you are working, BAI asks <em>Finish work now?</em> Tap
             <strong>Finish now</strong> and you are in Life straight away.</li>
       </ul>
-      <p><strong>15 minutes before</strong> work starts and ends, BAI tells you:
+      <p><strong>30 minutes before</strong> work starts and ends with Fixed hours, and
+        <strong>15 minutes before</strong> with Custom hours, BAI tells you:
         <em>Work starts at 9:00</em>, <em>Work ends at 17:00</em>.</p>
       <ul>
         <li>On the lock screen, the notification has three buttons:
@@ -478,6 +479,9 @@
         Starting later keeps you in Life until then. Starting early or staying longer
         keeps you in Work, and that time counts as work you chose. Finishing early is
         simply a shorter day. Each start and end gets one heads-up.
+        <span class="new">New</span> With Fixed hours, when work ends, a <em>Switched to
+        Life mode</em> notification carries the same three buttons – <em>Still
+        working?</em> – so you can still stay longer if you did not decide earlier.
       </p>
       <p class="pillar-when">
         Working in the evening, at the weekend or on a day off? Use
@@ -489,7 +493,7 @@
       <img src="img/finish-now.png" alt="The Finish work now? sheet in BAI, opened from the mode chip, saying Work ends at 9:16pm, with a Finish now choice" onerror="shotMissing(this)">
       <img src="img/heads-up-notification.png" alt="A BAI notification reading Work ends at 5:00pm, BAI switches you to Life mode then, with buttons +15 min, +30 min and +1 h" onerror="shotMissing(this)">
       <img src="img/heads-up-later.png" alt="The Finish now or stay longer? sheet in BAI, for Work ends at 9:19pm, with Finish now above +15 min, +30 min and +1 h, each showing the new end time" onerror="shotMissing(this)">
-      <figcaption>Mode chip · 15 minutes before · move it for today</figcaption>
+      <figcaption>Mode chip · before work starts or ends · move it for today</figcaption>
     </figure>
   </div>
 
@@ -514,6 +518,12 @@
             has turned heavy, for example <em>3 heavy weeks this month. Plan two days
             off in the next two weeks</em>. Once a month, on the first look-back after
             it turns heavy.</li>
+        <li><span class="new">New</span> <strong>Next week:</strong> when it already
+            looks heavy, for example <em>Next week looks heavy: 2 overloaded days.
+            Plan an evening free now</em>.</li>
+        <li><span class="new">New</span> <strong>Next month:</strong> on the month's
+            last look-back, when the coming month already looks heavy: <em>Next month
+            looks heavy: 3 heavy weeks. Plan a day or two off in it</em>.</li>
       </ul>
       <p>
         Only the lines with something behind them are shown. The notification itself
@@ -545,10 +555,10 @@
         You see it when you look: <strong>tap the figures</strong> on the dashboard's
         bottom card, on the Today, Week or Month tab, or <strong>open a day on
         Schedule</strong>, and a <em>Break</em> note shows when the load calls for
-        one. <span class="new">New</span> If you would also like to be told when the
-        day's break comes, or the evening a heavy week calls for, turn on
-        <strong>Break alerts</strong> in Controls
-        (<a href="#controls-break-alerts">how</a>). They are off until you turn them on.
+        one. <span class="new">New</span> <strong>Break alerts</strong> also tell
+        you when the day's break comes, and the evening a heavy week calls for.
+        They are on unless you turn them off in Controls
+        (<a href="#controls-break-alerts">how</a>).
       </p>
       <ul>
         <li><strong>A day</strong>: after 2 hours or more back to back (a gap of 10
@@ -1179,10 +1189,10 @@
       <p>
         The <em>Break</em> note says when your day calls for a break
         (<a href="#pillars-a-break-when-your-load-calls-for-one">more about
-        breaks</a>). To be told when that moment comes, turn on <strong>Break
-        alerts</strong> under <strong>Breaks</strong> in Controls. They are
-        <strong>off until you turn them on</strong>, and the switch changes only
-        these alerts: your other notifications stay as they are.
+        breaks</a>). <strong>Break alerts</strong> tell you when that moment
+        comes. They are <strong>on unless you turn them off</strong> under
+        <strong>Breaks</strong> in Controls, and the switch changes only these
+        alerts: your other notifications stay as they are.
       </p>
       <ul>
         <li>The alert comes when the unbooked time the note names starts, and says
@@ -1200,7 +1210,9 @@
         <li><strong>In a heavy week</strong>, when the week's note names an
             evening to keep free, the alert comes as that evening starts — when your
             work hours end, or at 18:00 — for example <em>Time to switch off – 2
-            overloaded days this week. Keep this evening free of work</em>. When the
+            overloaded days ahead this week. Keep this evening free of work</em>.
+            It says whether the overloaded days are still ahead or earlier in
+            the week. When the
             note names only a free day off, you are told at 18:00 the evening
             before: <em>Keep tomorrow free</em>. At most one a week.</li>
         <li><strong>A heavy month</strong> has no alert of its own, since planning
@@ -1507,6 +1519,35 @@
         BAI does not guess what an event is or tell you how long it should take. You
         know what you booked; this is only so nothing lands unnoticed.
       </p>
+      <p>
+        <span class="new">New</span> The number on the dashboard's Schedule tile counts
+        these strips — this one and the one for overlapping events. Each strip carries
+        the same bell, whatever day you are looking at, and so does each event it is
+        about in the day's list. Read the strip, or delete the event, and the bell goes –
+        from the strip, the event and the dashboard together. A new event also says
+        <em>New in your calendar</em> until the strip is read. Two events that
+        overlap carry the overlap strip's icon, two arrows meeting with a flame between them, and the word <em>Overlap</em> at the end of their line for
+        as long as they overlap, read or not – faded when one of them is set not to
+        count.
+      </p>
+      <p>
+        <span class="new">New</span> <strong>A day ahead that tips over.</strong>
+        When something added to your calendar pushes a coming day past what a working
+        day holds, BAI tells you once: <em>Thursday is now overloaded – "Client
+        workshop" brings it to 10h booked, past the 8 hours BAI counts as a working
+        day</em>, and, when the week turns heavy with it, how many overloaded days
+        that week now has. On the Schedule it shows as a red strip with the same bell,
+        <em>Review ›</em> opens the day. A day already overloaded when BAI first looks
+        is not told, and a day that eases and tips again is told again.
+      </p>
+      <p>
+        <span class="new">New</span> <strong>A heavy week ahead.</strong> At 07:00 on
+        the first work day of a heavy week (two overloaded days or more, or a long
+        week), BAI says so: <em>A heavy week ahead – 2 overloaded days ahead this
+        week</em>, with an evening to keep free. When that morning is itself
+        overloaded, you get one notification, not two: <em>Today is overloaded, and so
+        is this week</em>.
+      </p>
     </div>
     <figure>
       <img src="img/new-in-calendar.png" alt="The New in your calendar page, highlighting a four-hour flight" onerror="shotMissing(this)">
@@ -1804,7 +1845,8 @@
       <h3><span class="num">3</span>Mode switches and reminders</h3>
       <ul>
         <li><strong>Work hours starting or ending</strong> — with Fixed or Custom hours,
-            BAI tells you <strong>15 minutes before</strong> each start and end, with
+            BAI tells you <strong>30 minutes before</strong> each start and end (15 with
+            Custom hours), with
             buttons to move it later for that day, or to start or finish now
             (<a href="#pillars-starting-late-or-staying-on">Daily use, step 8</a>). The
             switch itself then happens on time, with a banner if BAI is open. On Android,
@@ -1846,7 +1888,7 @@
     <figure>
       <img src="img/alert-banner.png" alt="An in-app banner telling the participant BAI switched them to Work mode" onerror="shotMissing(this)">
       <img src="img/heads-up-banner.png" alt="The dashboard with a banner reading Work ends at 9:18pm, BAI switches you to Life mode then, and a Change button" onerror="shotMissing(this)">
-      <figcaption>Alerts · in the app, and 15 minutes before</figcaption>
+      <figcaption>Alerts · in the app, and before work starts or ends</figcaption>
     </figure>
   </div>
 </section>
