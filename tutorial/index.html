@@ -207,7 +207,7 @@
 <header>
   <h1>Using BAI</h1>
   <!-- Change this date whenever the guide is edited. -->
-  <p class="updated">Last updated: 12 December 2026</p>
+  <p class="updated">Last updated: 13 December 2026</p>
   <p class="lede">
     BAI helps you understand your workload and become more aware of your work-life boundaries. 
     It can support you in communicating and negotiating these boundaries with others, 
@@ -1427,7 +1427,7 @@
         choose <strong>Don't count the series</strong>.
       </p>
       <p>
-        <span class="new">New</span> Each mark on an event card now has its own small icon before its word:
+        Each mark on an event card now has its own small icon before its word:
         a minus in a circle for <em>Not counted</em>, headphones for <em>Focus
         time</em>, a person for <em>Personal</em>, a checklist for <em>Prepare</em>
         and sparkles for <em>New</em>. All-day entries read <em>All day · Not
@@ -1435,7 +1435,7 @@
         <em>Booked hours</em> page.
       </p>
       <p>
-        <span class="new">New</span> <strong>One mark at a time.</strong> An event is either not counted, focus
+        <strong>One mark at a time.</strong> An event is either not counted, focus
         time or personal, never two at once. While one is set, the event cannot be
         swiped, and tapping it offers only the way to take that mark off. The
         choices also have shorter wording, such as <em>Count it again</em> and
@@ -1480,7 +1480,7 @@
         <strong>Personal event</strong>.
       </p>
       <p>
-        <span class="new">New</span> This used to be called <em>one of my own plans</em>. It works the same;
+        This used to be called <em>one of my own plans</em>. It works the same;
         only the name changed, here and in Insights.
       </p>
       <details class="more">
@@ -1960,8 +1960,11 @@
               switch itself then happens on time, with a banner if BAI is open.
               With Fixed hours, the end of work brings one more notice,
               <em>Switched to Life mode</em>, with the same buttons. On Android,
-              allow <em>Alarms &amp; reminders</em> when BAI asks (once) so these arrive on
-              the minute even with the screen off.</li>
+              allow <em>Alarms &amp; reminders</em> when BAI asks so these arrive on
+              the minute even with the screen off. <span class="new">New</span> If you let that go, Controls shows a
+              red note under your hours until it is allowed; tap it to allow. By location
+              has the same kind of note while BAI cannot see where you are with the app
+              closed.</li>
           <li><strong>A day ahead is now overloaded</strong> and
               <strong>A heavy week ahead</strong> — when your calendar fills a coming
               day or week (<a href="#schedule-new-in-your-calendar">Schedule, step 7</a>).</li>
@@ -1996,6 +1999,16 @@
               a work day (<a href="#mood-how-did-yesterday-go">Mood</a>). When the
               question about work outside your hours is due too, both come in one
               banner.</li>
+          <li><span class="new">New</span> <strong>Keep BAI working while closed</strong> — Android only, once: your
+              permissions are fine, but Android may pause BAI and remove them if you do
+              not open it for a few months. Tap <strong>Open settings</strong>, scroll
+              down to <em>Pause app activity if unused</em> and switch it off. If you
+              let it go, Controls shows a <strong>Keep BAI running</strong> row with the
+              same advice; it goes once the switch is off. If the switch is already
+              off, BAI does not ask.</li>
+          <li><strong>BAI lost access</strong> — when calendar, location or notifications
+              were allowed before and are not now. Tap <strong>Turn back on</strong> and
+              allow them again in Settings.</li>
         </ul>
       </details>
     </div>
@@ -2436,7 +2449,7 @@
       </details>
     </div>
     <figure>
-      <img src="img/widget-iphone.png" alt="The small BAI widget on an iPhone home screen: Today, Overloaded, 10.3h booked, 7.0h left, as of 14:31" onerror="shotMissing(this)">
+      <img src="img/widget-iphone.png" alt="The small BAI widget on an iPhone home screen: a ring reading the share of today used, the day in a word, the hours booked, what is on now or next, and when it was last updated" onerror="shotMissing(this)">
       <figcaption>On an iPhone home screen</figcaption>
       <img style="margin-top:18px;max-width:180px;margin-left:auto;margin-right:auto" src="img/widget-iphone-lock.png" alt="The round BAI widget on an iPhone lock screen: a full ring reading 323%" onerror="shotMissing(this)">
       <figcaption>On the lock screen — over 100% means more is booked than the day holds</figcaption>
@@ -2454,15 +2467,14 @@
             screen.</li>
       </ol>
       <p>
-        It shows the day in a word — <em>Balanced</em>, <em>Filling up</em>,
-        <em>Overloaded</em> — the hours booked, and when it was last updated. Android
-        has no lock-screen widgets on phones, so this one is for the home screen only.
+        Android has no lock-screen widgets on phones, so this one is for the home
+        screen only. What it shows is in the next step.
       </p>
     </div>
     <figure>
       <img src="img/widget-android-picker.png" alt="Android's widget list opened on BAI: Today's capacity, or a quick mood check-in" onerror="shotMissing(this)">
       <figcaption>Widgets · BAI</figcaption>
-      <img style="margin-top:18px" src="img/widget-android.png" alt="The BAI widget on an Android home screen: Balanced, 4.5h booked, as of 11:42 AM" onerror="shotMissing(this)">
+      <img style="margin-top:18px" src="img/widget-android.png" alt="The BAI widget on an Android home screen: a ring reading the share of today used, the day in a word, the hours booked, what is on now or next, and when it was last updated" onerror="shotMissing(this)">
       <figcaption>On the home screen</figcaption>
     </figure>
   </div>
@@ -2470,23 +2482,30 @@
   <div class="step" id="widget-what-it-shows">
     <div class="step-body">
       <h3><span class="num">3</span>What it shows, and where a tap goes</h3>
-      <p>On an iPhone, the small and medium widgets follow your day:</p>
+      <p>
+        <span class="new">New</span> The home-screen widget now looks the same on an
+        iPhone and on Android:
+      </p>
       <ul>
-        <li>Before an event, the next start time: <em>Next 14:00</em>.</li>
-        <li>During an event: <em>Event in progress until 22:30</em>. Back-to-back
-            events count as one, so that is when you are next free.</li>
-        <li>After the last event: <em>2.5h booked – all done</em>.</li>
+        <li><strong>A ring</strong> with how much of today is used, as a percentage,
+            in the day's colour, and the day in a word beside it: <em>Balanced</em>,
+            <em>Filling up</em>, <em>Overloaded</em>.</li>
+        <li><strong>The hours booked</strong>: <em>4.5h booked</em>.</li>
+        <li><strong>What is on</strong>: before an event, <em>Next 14:00</em>; during
+            one, <em>Now · until 15:30</em> (back-to-back events count as one, so that
+            is when you are next free); after the last, <em>All done for today</em>.</li>
+        <li><strong>When it was last updated</strong>: <em>as of 11:42</em>.</li>
       </ul>
       <p>
-        On Android, the widget shows the status and booked hours, and adds
-        <em>– all done</em> after the last event. It can take up to about 30 minutes
-        to change.
+        <strong>Tap the widget</strong> to open Schedule on today.
       </p>
       <p>
-        <strong>Tap the widget</strong> to open Schedule on today. With the calendar off,
-        tap a face to log that mood without opening BAI, or tap anywhere else on the
-        widget to open the dashboard. On an iPhone lock screen, the round widget then
-        shows only the mood you last logged.
+        <strong>With the calendar off</strong>, the widget asks <em>How are you?</em>
+        and shows five faces. Tap a face to log that mood without opening BAI; the
+        line under the faces then shows the mood you last logged and when, such as
+        <em>Calm · 14:12</em>. Tap anywhere else on the widget to open the dashboard.
+        On an iPhone lock screen, the round widget then shows only the mood you last
+        logged.
       </p>
     </div>
   </div>
