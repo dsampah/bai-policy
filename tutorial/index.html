@@ -670,6 +670,7 @@
     <li><a href="#controls-by-focus-and-by-do-not">switch mode with Focus or Do Not Disturb</a></li>
     <li><a href="#controls-switching-by-hand-with-the-schedule">switch to Work by hand</a></li>
     <li><a href="#controls-going-on-holiday">turn BAI off for a holiday</a></li>
+    <li><a href="#controls-plan-time-off-ahead">plan time off ahead</a></li>
     <li><a href="#controls-calendars-on-this-phone">choose which calendars count</a></li>
     <li><a href="#controls-connect-a-calendar-by-its-link">connect a calendar by its link</a></li>
     <li><a href="#status-partly-available-an-agreed-arrangement">set a part-time arrangement</a></li>
@@ -848,8 +849,15 @@
         by itself.
       </p>
       <p>
-        Tap the day letters to pick your working days — selected days are filled in.
-        Weekends are off by default.
+        <span class="new">New</span> While the schedule is on, a green box under the
+        switch says what it is set to, for example <em>Fixed hours · Mon–Fri · 9:00 – 17:00</em>.
+        Tap <strong>Change</strong> beside it to open the <strong>Work schedule</strong>
+        page. There, tap the day letters to pick your working days (selected days are
+        filled in; weekends are off by default) and choose how your mode is decided.
+      </p>
+      <p>
+        Anything that stops your schedule from working, like a missing permission,
+        still shows in red on Controls, under the switch.
       </p>
       <details class="more">
         <summary>More detail</summary>
@@ -873,15 +881,25 @@
         two answers:
       </p>
       <ul>
-        <li><strong>Holiday or days off</strong>: pick the day you are back (tap one
-            day), or mark the days you are away (drag across them; you are back the day
-            after). Controls then says <em>Off until …</em>. On that day BAI turns your
+        <li><strong>Holiday or days off</strong>: your time off starts today, so you
+            only tap the day you are back. Controls then says <em>Off until …</em>.
+            <span class="new">New</span> Starting later? Tap <em>Starting later? Plan it
+            under Time off</em> instead – see below. On that day BAI turns your
             schedule back on by itself and sends one notification at 08:00:
             <em>Welcome back</em>. Open BAI once that day so it can pick up switching
             your modes.</li>
         <li><strong>I'll switch modes myself</strong>: the schedule goes off and stays
             off until you turn it on. No reminders.</li>
       </ul>
+      <p id="controls-plan-time-off-ahead">
+        <span class="new">New</span> <strong>Plan time off ahead.</strong> Under the
+        schedule in Controls, tap <strong>Time off</strong>, then <strong>Add time
+        off</strong> and mark the days you are away. Add as many stretches as you like.
+        On the first day BAI turns your schedule off by itself, and on the day you are
+        back it turns it on again. Planned days show an umbrella on the Schedule
+        calendar, and a <em>Time off</em> card on those days – tap it to open the Time
+        off page.
+      </p>
       <details class="more">
         <summary>More detail</summary>
         <p>
@@ -890,6 +908,29 @@
         </p>
         <p class="why">
           While you are away, BAI stops its mood reminders and skips the weekly look-back.
+        </p>
+        <p>
+          Planned time off sends three notifications: <em>Time off starts tomorrow</em>
+          at the end of your last work day before it, <em>Enjoy your time off</em> at
+          08:00 on the first day, and <em>Welcome back</em> at 08:00 on the day you are
+          back. Tap either of the first two to open the Time off page, where you can
+          still change the dates. Its days get no overload or break alerts, even before
+          they start.
+        </p>
+        <p>
+          Two stretches never share a day: if new dates overlap one you already have,
+          BAI offers to join them into one, or lets you pick other dates. If they only
+          meet it – back to back, or with just a weekend between – you can also keep
+          them as two; BAI still treats them as one stretch, so the schedule stays off
+          in between and you get one set of notifications. Days already planned cannot
+          be picked again, and you can plan up to a year ahead. Switching the schedule
+          off for a holiday checks your planned dates the same way.
+        </p>
+        <p>
+          Tap a stretch on the Time off page to change its dates or remove it. While one
+          is running you can change the day you are back, or tap <em>I'm back
+          early</em>. If your schedule was already off when a stretch starts, it stays
+          off afterwards.
         </p>
         <p class="why">
           Your time off is left out of Insights, from the day
@@ -956,7 +997,8 @@
   <div class="step" id="controls-choose-how-your-mode-is-decided">
     <div class="step-body">
       <h3><span class="num">2</span>Choose how your mode is decided</h3>
-      <p>Pick one — BAI uses one way at a time:</p>
+      <p>On the Work schedule page (Controls › <strong>Change</strong>), pick one — BAI
+        uses one way at a time:</p>
       <ul>
         <li><strong>Fixed hours</strong> — the same window every working day. Tap
             <em>Work hours</em> to set it.</li>
@@ -1107,7 +1149,12 @@
       <h3><span class="num">3</span>Turn the calendar on</h3>
       <p>
         Scroll to <strong>What BAI reads</strong> and switch <strong>Calendar</strong>
-        on. Two ways to give BAI a calendar appear beneath it — use either, or both:
+        on. <span class="new">New</span> A green box beneath it shows a tag for your
+        phone's calendars and one for connected calendars, for example
+        <em>Phone · all</em> and <em>Connected · 1</em>; a green dot means it is read.
+        The box stays grey until at least one calendar is read.
+        Tap the box to open the <strong>Calendars</strong> page, with the two ways to
+        give BAI a calendar – use either, or both:
       </p>
       <ul>
         <li><strong>Calendars on this phone</strong> — the calendars already in your
@@ -1125,7 +1172,8 @@
         <p class="why">
           With the switch off, the Schedule and the dashboard say
           <em>Calendar is off</em>. With it on but no calendar chosen yet, they say
-          <em>No calendar connected</em>. Either one takes you straight here.
+          <em>No calendar connected</em>. <em>Open Controls</em> takes you to the
+          switch; <em>Choose calendars</em> takes you straight to the Calendars page.
         </p>
         <p>
           <strong>Switching it off</strong>: BAI first says
@@ -1148,7 +1196,8 @@
     <div class="step-body">
       <h3><span class="num">4</span>Calendars on this phone</h3>
       <p>
-        Tap <strong>Calendars on this phone</strong>. The first time, your phone asks
+        On the Calendars page (tap the green box under the Calendar switch), tap
+        <strong>Calendars on this phone</strong>. The first time, your phone asks
         whether BAI may read its calendars — this is the only place it asks.
       </p>
       <p>
@@ -1174,7 +1223,8 @@
       <h3><span class="num">5</span>Connect a calendar by its link</h3>
       <p>
         For a calendar that is not on your phone — or one you would rather keep off
-        it — tap <strong>Connected calendars</strong>, then <strong>+</strong>.
+        it — on the Calendars page, tap <strong>Connected calendars</strong>, then
+        <strong>+</strong>.
         Choose where it lives: Outlook, Google, iCloud, Proton, Fastmail, Zoho,
         Nextcloud, or <em>Other</em> for anything else.
       </p>
@@ -1264,7 +1314,7 @@
       </details>
     </div>
     <figure>
-      <img src="img/controls-break-alerts.png" alt="Controls with the Breaks section: Only break alerts. Your other notifications stay as they are. The Break alerts switch is on, with the line When your day calls for a break, at the time BAI names" onerror="shotMissing(this)">
+      <img src="img/controls-break-alerts.png" alt="Controls with the Breaks section: Break only, other notifications stay as they are. The Break alerts switch is on, with the line When your day calls for a break, at the time BAI names" onerror="shotMissing(this)">
       <figcaption>Breaks in Controls</figcaption>
     </figure>
   </div>
@@ -2194,6 +2244,14 @@
       <p>
         <strong>Tap a day</strong> to see its status, mood, booked hours and time in Work
         mode.
+      </p>
+      <p>
+        <span class="new">New</span> <strong>Days you did not open BAI are filled in.</strong>
+        The next time you open it, BAI goes back over the days it missed: your work hours
+        (with Fixed or Custom hours) and the statuses your calendar events would have set.
+        A work day spent in Work mode with nothing else on shows as <em>Busy</em>. This
+        only happens on the work days you picked, so a weekend you left out stays as it
+        was. Just opened BAI? Insights updates by itself once that is done.
       </p>
       <details class="more">
         <summary>More detail</summary>
