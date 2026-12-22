@@ -513,7 +513,7 @@
         <li>hours you worked outside your hours, and Work mode past your schedule,</li>
         <li>the status you were in most,</li>
         <li>how you felt on average,</li>
-        <li><span class="new">New</span> how your days went, from your answers to
+        <li>how your days went, from your answers to
             <em>How did yesterday go?</em>, for example <em>How your days went: 2 went
             well, 1 hard going</em>. It shows once you have answered for at least two
             days that week.</li>
@@ -673,7 +673,7 @@
     <li><a href="#controls-by-location-pin-the-places">switch mode by where I am</a></li>
     <li><a href="#controls-by-focus-and-by-do-not">switch mode with Focus or Do Not Disturb</a></li>
     <li><a href="#controls-switching-by-hand-with-the-schedule">switch to Work by hand</a></li>
-    <li><a href="#controls-going-on-holiday">turn BAI off for a holiday</a></li>
+    <li><a href="#controls-going-on-holiday">turn BAI off for time off</a></li>
     <li><a href="#controls-plan-time-off-ahead">plan time off ahead</a></li>
     <li><a href="#controls-calendars-on-this-phone">choose which calendars count</a></li>
     <li><a href="#controls-connect-a-calendar-by-its-link">connect a calendar by its link</a></li>
@@ -775,6 +775,9 @@
               (<a href="#pillars-tell-bai-how-you-feel">Daily use, step 2</a>).</li>
           <li><strong>On a day with nothing booked</strong>, it says so, with the mood you
               checked in today under it.</li>
+          <li><span class="new">New</span> <strong>On time off</strong>, once nothing
+              more is booked today, the box shows an umbrella and <em>Time off</em>,
+              with today's mood under it.</li>
           <li><strong>With your calendar off</strong>, it shows your mood instead —
               and whether it is setting your status. With no check-in today, it asks
               <em>How are you feeling? ›</em>: tap it to check in.</li>
@@ -914,14 +917,25 @@
 
   <div class="step" id="controls-going-on-holiday">
     <div class="step-body">
-      <h3><span class="num">1a</span>Going on holiday? Tell BAI when you are back</h3>
+      <h3><span class="num">1a</span>Taking time off? Tell BAI when you are back</h3>
       <p>
-        Switching the schedule off asks <strong>Turning your schedule off</strong>, with
-        two answers:
+        Switching the schedule off asks <strong>Turning your schedule off</strong>.
+        <span class="new">New</span> Pick the kind of time off –
+        <strong>Holiday / time off</strong>, <strong>Sick</strong>, <strong>Sick child</strong>,
+        <strong>Parental leave</strong>, <strong>Time off in lieu</strong> or
+        <strong>Other time off</strong> – or keep the schedule off yourself:
       </p>
       <ul>
-        <li><strong>Holiday or days off</strong>: your time off starts today, so you
-            only tap the day you are back. Controls then says <em>Off until …</em>.
+        <li><strong>A kind of time off</strong>: your time off starts today, so you
+            only tap the day you are back.
+            <span class="new">New</span> Sick and don't know when you'll be back?
+            Tap <em>Not sure yet</em>. BAI keeps the time off going and asks
+            whether you are still off – each work day for the first week, then
+            twice a week – at 08:00 on the lock screen (as <em>Still off
+            today?</em>, so it never says "sick" there) and when you open BAI.
+            Answer <em>Yes, still off</em>, <em>I'm back today</em> or <em>Set
+            the day back</em>. Switch to Work or start working outside your
+            hours meanwhile and BAI asks <em>Back at work?</em> first. Controls then says <em>Off until …</em>.
             Starting later? Tap <em>Starting later? Plan it
             under Time off</em> instead – see below. On that day BAI turns your
             schedule back on by itself and sends one notification at 08:00:
@@ -932,14 +946,25 @@
       </ul>
       <p id="controls-plan-time-off-ahead">
         <strong>Plan time off ahead.</strong> Under the
-        schedule in Controls, tap <strong>Time off</strong> (shown while the schedule is
-        on), then <strong>Add time
+        schedule in Controls, tap <strong>Time off</strong>, then <strong>Add time
         off</strong> and mark the days you are away. Add as many stretches as you like.
         On the first day BAI turns your schedule off by itself, and on the day you are
         back it turns it on again. Days off – planned, under way or already taken –
         show an umbrella beside the date on the Schedule (week strip and Month view)
         on the dashboard's Week and Month days and in the Insights month calendar, and a <em>Time off</em> card on
         those days – tap it to open the Time off page.
+        <span class="new">New</span> You pick the kind of time off first, then the
+        days. Everywhere else BAI says only <em>Time off</em> – on the dashboard,
+        the widget, the Schedule card and the Time off page's <em>Now</em> and
+        <em>Coming up</em>, as in <em>Time off · back Thu 24 Dec</em> – so nobody
+        glancing at your phone reads why you are away. The kind shows only under
+        <em>Earlier</em>, where a holiday reads <em>Time off</em>. You can change
+        the kind by tapping the stretch. The first-day notification follows
+        the kind: <em>Get well soon</em> for sick days, <em>Take care</em> for a
+        sick child. The calendars keep one umbrella for every kind.
+        <span class="new">New</span> Weekends and other days you don't work get no
+        umbrella, as they are days off anyway; the widget and the dashboard still
+        say you are on time off.
       </p>
       <details class="more">
         <summary>More detail</summary>
@@ -949,14 +974,39 @@
         </p>
         <p class="why">
           While you are away, BAI stops its mood reminders and skips the weekly look-back.
+          <span class="new">New</span> A day off can be overloaded too, so overload
+          and look-ahead notices, break alerts and your <em>Remind me to prepare</em>
+          reminders still come during time off – except on <em>Sick</em> and
+          <em>Sick child</em> days, when they, and the <em>New in your
+          calendar</em> notifications, stay quiet.
         </p>
         <p>
           Planned time off sends three notifications: <em>Time off starts tomorrow</em>
           at the end of your last work day before it, <em>Enjoy your time off</em> at
           08:00 on the first day, and <em>Welcome back</em> at 08:00 on the day you are
           back. Tap either of the first two to open the Time off page, where you can
-          still change the dates. Its days get no overload or break alerts, even before
-          they start.
+          still change the dates.
+          <span class="new">New</span> Keep your schedule off and switch modes
+          yourself? You can plan time off too: the days get the umbrella and are left
+          out of Insights, your schedule stays off, and you get only the first two
+          notifications.
+        </p>
+        <p>
+          <span class="new">New</span> Under <em>Earlier</em>, each past stretch
+          shows its kind and how many work days it took, and the top line totals
+          your work days off this year, split by kind.
+          <span class="new">New</span> Swipe a stretch to the left to delete it, or
+          tap it to change its kind. Deleted days go back into Insights as ordinary
+          days, and <em>Undo</em> brings them back straight after. Weekends and other days you don't work are not
+          counted.
+        </p>
+        <p>
+          <span class="new">New</span> Forgot to add some days? Tap <em>Add time
+          off</em> and pick days that have already gone, up to a year back. They
+          show under <em>Earlier</em>, get the umbrella and are left out of
+          Insights; nothing is switched for them. If they run on past today, the
+          rest becomes the time off under way. Turning your schedule off still
+          starts time off today.
         </p>
         <p>
           Two stretches never share a day: if new dates overlap one you already have,
@@ -983,7 +1033,7 @@
       </details>
     </div>
     <figure>
-      <img src="img/schedule-off-question.png" alt="The Turning your schedule off sheet, with Holiday or days off and I'll switch modes myself" onerror="shotMissing(this)">
+      <img src="img/schedule-off-question.png" alt="The Turning your schedule off sheet, with the kinds of time off and I'll switch modes myself" onerror="shotMissing(this)">
       <figcaption>Controls · switching the schedule off</figcaption>
     </figure>
   </div>
@@ -2075,7 +2125,8 @@
           <li><strong>Reminders</strong> — no places pinned yet, By Focus not set up, or
               still in Work mode after two days. Usually a setting that needs a look.</li>
           <li><strong>Still in Life mode</strong> — after five work days in Life with the
-              schedule on (weekends not counted), then every five work days. On holiday?
+              schedule on (weekends not counted), then every five work days.
+              <span class="new">New</span> Days of time off are not counted either. On holiday?
               Switch the schedule off and tell BAI when you are back
               (<a href="#controls-going-on-holiday">Controls, step 1a</a>).</li>
           <li><strong>Welcome back</strong> — 08:00 on the day you said you are back from
@@ -2151,6 +2202,8 @@
           screen, then in the app once a day until you check in (twice a day with the
           calendar off or none connected). It never asks on a non-working day, or while
           your schedule is off.
+          <span class="new">New</span> Days of time off do not count towards the five,
+          so it does not ask the moment you are back from a holiday.
         </p>
         <div class="callout">
           BAI may offer to match your status to how you feel. Accepting is optional; the
@@ -2205,7 +2258,9 @@
           <li>It is <strong>optional</strong>, and only ever in the app, never on the lock
               screen. Your answer is saved and changes nothing else.</li>
           <li>It asks at most once a day, only about yesterday, and only when yesterday was
-              a work day. With your schedule off, it does not ask.</li>
+              a work day. With your schedule off, it does not ask.
+              <span class="new">New</span> Nor on your first day back from time off:
+              yesterday was still a day off.</li>
           <li>Let it pass three times in a row and it rests for a week. Answering any
               day keeps it coming.</li>
           <li>When BAI also wants to know about work outside your hours yesterday, both
@@ -2300,8 +2355,9 @@
       <details class="more">
         <summary>More detail</summary>
         <p>
-          Days you took off – the schedule turned off for a holiday – show an umbrella and are
-          left out of every figure on the page. If you worked on one, it is counted on its own,
+          Days of time off – holidays, sick days and more – show an umbrella (on your
+          work days only) and are left out of every figure on the page. Tap one and
+          it says which kind it was. If you worked on one, it is counted on its own,
           as <strong>Work during time off</strong> under <em>Your personal time</em>.
         </p>
       </details>
@@ -2324,7 +2380,7 @@
         see each check-in, with its day and time.
       </p>
       <p>
-        <span class="new">New</span> <strong>How your days went</strong> follows it
+        <strong>How your days went</strong> follows it
         once you have answered <em>How did yesterday go?</em> for at least five days
         in four weeks, with at least one good day and one hard day among them. It
         counts the days that went well, mixed and hard going, sets the hours booked
@@ -2611,7 +2667,7 @@
         <li><strong>When it was last updated</strong>: <em>as of 11:42</em>.</li>
       </ul>
       <p>
-        <span class="new">New</span> <strong>On a day off</strong> an icon takes the
+        <strong>On a day off</strong> an icon takes the
         ring's place: an umbrella with <em>Time off</em> and the day you are back,
         such as <em>Back Mon 21 Dec</em>, or a sofa with <em>Not a work day</em> when
         nothing is booked on it. If there is still something in your calendar that

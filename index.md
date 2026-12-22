@@ -1,6 +1,6 @@
 # BAI — Privacy Policy
 
-**Last updated:** 8 December 2026
+**Last updated:** 22 December 2026
 
 BAI is a research application used by enrolled participants of a study assessed
 by **Sikt — the Norwegian Agency for Shared Services in Education and Research**
@@ -137,9 +137,10 @@ All of the following is read and stored locally, and is never sent anywhere:
   store off-device, or transmit your calendar
 - **Your work hours** — the schedule you set, and the times BAI switched you
   between Work and Life
-- **Time off** — when you turned your schedule off for a holiday or days off,
-  and the day you said you would be back, so those days can be left out of
-  Insights
+- **Time off** — the days you take off or plan ahead, the kind (holiday,
+  sick, sick child, parental leave, time off in lieu or other), and the day you
+  said you would be back, so those days can be left out of Insights. If you
+  delete a stretch, BAI keeps the date you deleted it
 - **Breaks** — when a break alert came, whether you opened it, when you asked
   to be reminded of a break, when BAI suggested stepping back, and whether
   Break alerts are on. Only what happened and when, never any wording
